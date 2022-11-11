@@ -4,8 +4,8 @@
 
 | Name  | Kontakt |
 | ------------- | ------------- |
-| Nils Tesch| Content Cell  |
+| Nils Tesch| tesch@hm.edu  |
 | Oliver Schlieper  | oliver.schlieper@hm.edu |
-| Aliha Ragab| Content Cell  |
-| Max Arnold  | Content Cell  |
+| Aliha Ragab| ragab.aliha@hm.edu |
+| Max Arnold  | maximilian.arnold@hm.edu |
 
