@@ -1,1 +1,0 @@
-# Alles was mit Apple Silicon zu tun hat
