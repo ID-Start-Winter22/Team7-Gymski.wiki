@@ -1,7 +1,4 @@
 Welcome to the chat-team-7 wiki!
-![Frame 2](https://user-images.githubusercontent.com/96564527/203988377-94d70a58-dfca-4b18-9a3b-78ea36683530.png)
-![Frame 3](https://user-images.githubusercontent.com/96564527/203988381-5755dcc7-bbdd-4608-a09b-91cf37f5a6f5.png)
-![Frame 4](https://user-images.githubusercontent.com/96564527/203988386-cca52f34-25e8-4edb-bc8c-92329910b0dd.png)
 ![Frame 5](https://user-images.githubusercontent.com/96564527/203988398-1724f995-1701-4c8e-bb80-647725bbf457.png)
 ![Frame 6](https://user-images.githubusercontent.com/96564527/203988400-6f84708d-88d2-4ba6-b99d-3455e4f21d34.png)
 ![Frame 7](https://user-images.githubusercontent.com/96564527/203988401-2bd3604c-2c52-4639-bdc2-89765ebea4c3.png)
