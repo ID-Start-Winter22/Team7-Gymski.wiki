@@ -1,8 +1,8 @@
 <img width="878" alt="GymSkiMeetTheTeam" src="https://user-images.githubusercontent.com/93930736/201345056-ad1c9a5e-08e8-4629-8c2d-29a15140bf74.png">
 
-# Meet the developers of GymSki
+# 👨‍👨‍👧‍👧 The developers of Gymski
 
-| Name  | Kontakt |
+| Name  | Contact |
 | ------------- | ------------- |
 | Nils Tesch| tesch@hm.edu  |
 | Oliver Schlieper  | oliver.schlieper@hm.edu |
