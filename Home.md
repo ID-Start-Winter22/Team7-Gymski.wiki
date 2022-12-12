@@ -1,6 +1,6 @@
 # Welcome to Gymski 
 
-Download the presentation[here](https://github.com/ID-Start-Winter22/chat-team-7/files/10092894/Gymski.Presentation.Sprint.0.pdf)
+Download the presentation 👉 [here](https://github.com/ID-Start-Winter22/chat-team-7/files/10092894/Gymski.Presentation.Sprint.0.pdf)
 
 ![Frame 1](https://user-images.githubusercontent.com/96564527/203988647-03e7d6c5-ed95-46f4-a16e-3335c3a1299f.png)
 ![Frame 2](https://user-images.githubusercontent.com/96564527/203988650-e86aed52-700d-4ea0-9d38-feaffda92aee.png)
