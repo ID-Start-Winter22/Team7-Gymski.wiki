@@ -1,1 +1,1 @@
-Results from Sprint 1
+# Results for Sprint 1 - Design Elements
