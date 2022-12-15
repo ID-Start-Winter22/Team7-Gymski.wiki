@@ -30,5 +30,8 @@ We already had the challenge feature in sprint1 but in this iteration we added s
 
 ## Issues
 [Help Daddy](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/1)
+
+[Feature: User can reuest challenges](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/9)
+
 [AWS Server deployment](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/35)
 
