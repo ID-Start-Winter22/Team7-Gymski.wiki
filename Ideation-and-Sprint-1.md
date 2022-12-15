@@ -18,6 +18,8 @@
 [Conversation Design Canvas](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/32)
 - Erstellung des Conversation Design Canvas auf Miro
 
+  https://miro.com/app/board/uXjVP-pEp8g=/
+
 [Modifiy the webpage (Font End) – basic landing page](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/30)
 - Das Frontend wurde erstellt und ist bereit
 
