@@ -41,7 +41,7 @@ We already had the challenge feature in sprint1 but in this iteration we added s
 
 [ Workout Schedule](https://github.com/ID-Start-Winter22/Team)
 
-[Modifiy the webpage (Font End)– basic landing page](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/30)7-Gymski/issues/2)
+[Modifiy the webpage (Font End) – basic landing page](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/30)
 
 [Conversation Design Canvas](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/32)
 
