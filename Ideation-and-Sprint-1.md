@@ -32,7 +32,7 @@ Wir hatten das Challenge Feature bereits in Sprint1, aber in dieser Iteration ha
 [Help Daddy](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/1)
 - Intent für Funktionen die der Bot kann
 
-[Feature: User can reuest challenges](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/9)
+[Feature: User can request challenges](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/9)
 - Intent für challenge request wurde angelegt und funktioniert
 
 [Design Iteration and new logo](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/22)
