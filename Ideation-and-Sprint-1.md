@@ -29,4 +29,5 @@ We already had the challenge feature in sprint1 but in this iteration we added s
 <img width="870" alt="Screenshot 2022-12-15 at 18 26 00" src="https://user-images.githubusercontent.com/96564527/207927420-471482d7-bba2-4191-96f9-31b66dade209.png">
 
 ## Issues
+[Help Daddy](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/1)
 
