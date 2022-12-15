@@ -2,9 +2,8 @@
 
 
 # Chatbot Development
-## Modifying the front end
-For this is was necessary to get the static folder from Michael Eggers’ repository. After this the bot interface looked really clean and the styling could be modified. 
-We also changed up the html and css file to get a custom landing page. 
+## Modifizierung des Front-Ends
+Dazu war es notwendig, den Static Ordner aus dem Repository von Michael Eggers zu holen. Danach sah die Bot-Oberfläche wirklich sauber aus und der Style konnte geändert werden. Wir haben auch die HTML- und CSS-Datei geändert, um eine benutzerdefinierte Website zu erhalten.
 
 html-snippet
 
@@ -16,13 +15,14 @@ css-snippet
 
 ## Gym Playlist Feature
 
-After changing the front end by implementing the static folder with CSS and Javascript Files, it was now possible to embed videos from YouTube in a bot message. This is done by writing an additional line of code with the keyword attachment and a YouTube link. (Hint: first the video was not visible and only after adding the keyword embed into the YouTube link, the bot successfully printed the desired message.
+Nach einer Änderung des Frontends durch die Implementierung des Static Ordners mit CSS- und Javascript-Dateien war es nun möglich, Videos von YouTube in eine Bot-Nachricht einzubetten. Dies geschieht durch das Schreiben einer zusätzlichen Codezeile mit dem Keyword "attachment" und einem YouTube-Link. (Tipp: zuerst war das Video nicht sichtbar und erst nach Hinzufügen des Keyword "embed" im YouTube-Link gab der Bot erfolgreich die gewünschte Nachricht aus.
 
 <img width="1024" alt="Screenshot 2022-12-15 at 18 23 33" src="https://user-images.githubusercontent.com/96564527/207926840-a9f725f5-215b-4832-a860-0af0d6caf783.png">
 
-## User can request challenges (+ easter egg)
+## Nutzer kann Challenges anfordern (+ easter egg)
 
-We already had the challenge feature in sprint1 but in this iteration we added some more challenges and implemented an easter egg - when the user completed a challenge and reports back to the bot, the bot will print out a funny easter egg to reward the user. Optionally the user can request another challenge after that. 
+Wir hatten das Challenge Feature bereits in Sprint1, aber in dieser Iteration haben wir einige weitere Herausforderungen hinzugefügt und ein Osterei implementiert – wenn der Benutzer eine Herausforderung abgeschlossen hat und sich beim Bot meldet, druckt der Bot ein lustiges Osterei, um den Benutzer zu belohnen. Optional kann der Benutzer danach eine weitere Herausforderung anfordern.
+
 
 <img width="942" alt="Screenshot 2022-12-15 at 18 25 17" src="https://user-images.githubusercontent.com/96564527/207927237-ea05afbd-5438-40b4-ae41-2ab7f3526cba.png">
 
