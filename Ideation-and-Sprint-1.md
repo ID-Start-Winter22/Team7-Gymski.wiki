@@ -30,10 +30,10 @@ Wir hatten das Challenge Feature bereits in Sprint1, aber in dieser Iteration ha
 
 ## Issues
 [Help Daddy](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/1)
-- Intent für Funktionen die der Bot kann 
+- Intent für Funktionen die der Bot kann
 
 [Feature: User can reuest challenges](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/9)
-- Intent für challenge reuest wurde angelegt und funktioniert
+- Intent für challenge request wurde angelegt und funktioniert
 
 [AWS Server deployment](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/35)
 
@@ -41,13 +41,13 @@ Wir hatten das Challenge Feature bereits in Sprint1, aber in dieser Iteration ha
 - Neues Logo wurde nach Aufforderung der Professoren überarbeitet
 
 [Presentation Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
-- presentation ist erstellt 
+- Präsentation ist erstellt 
 
 [ Workout Schedule](https://github.com/ID-Start-Winter22/Team)
-- der Intent für den Trainingsplan wurde erstellt 
+- Der Intent für den Trainingsplan wurde erstellt 
 
 [Modifiy the webpage (Font End) – basic landing page](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/30)
-- Das Frontend wurde erstellt und ist bereit 
+- Das Frontend wurde erstellt und ist bereit
 
 [Conversation Design Canvas](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/32)
 - Erstellung des Conversation Design Canvas auf Miro
