@@ -1,6 +1,6 @@
 <img width="878" alt="GymSkiMeetTheTeam" src="https://user-images.githubusercontent.com/93930736/201345056-ad1c9a5e-08e8-4629-8c2d-29a15140bf74.png">
 
-# 👨‍👨‍👧‍👧 The developers of Gymski
+# 👨‍👨‍👧‍👧 Die Entwickler von Gymski
 
 | Name  | Contact |
 | ------------- | ------------- |
