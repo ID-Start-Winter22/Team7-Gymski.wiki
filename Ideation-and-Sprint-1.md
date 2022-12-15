@@ -35,8 +35,6 @@ Wir hatten das Challenge Feature bereits in Sprint1, aber in dieser Iteration ha
 [Feature: User can reuest challenges](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/9)
 - Intent für challenge request wurde angelegt und funktioniert
 
-[AWS Server deployment](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/35)
-
 [Design Iteration and new logo](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/22)
 - Neues Logo wurde nach Aufforderung der Professoren überarbeitet
 
