@@ -14,5 +14,9 @@ css-snippet
 
 <img width="942" alt="Screenshot 2022-12-15 at 18 22 15" src="https://user-images.githubusercontent.com/96564527/207926598-39a2d014-e736-4905-ac67-85fa6643bef3.png">
 
+## Gym Playlist Feature
 
+After changing the front end by implementing the static folder with CSS and Javascript Files, it was now possible to embed videos from YouTube in a bot message. This is done by writing an additional line of code with the keyword attachment and a YouTube link. (Hint: first the video was not visible and only after adding the keyword embed into the YouTube link, the bot successfully printed the desired message.
+
+<img width="1024" alt="Screenshot 2022-12-15 at 18 23 33" src="https://user-images.githubusercontent.com/96564527/207926840-a9f725f5-215b-4832-a860-0af0d6caf783.png">
 
