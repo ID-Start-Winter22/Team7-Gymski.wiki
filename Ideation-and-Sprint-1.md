@@ -1,7 +1,30 @@
 # Design Elements
+[Presentation Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
+- Präsentation ist erstellt 
+
+[Short Story about Bot (like movie character)](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/31)
+- Formulierung der short Story zum Chatbot Charakter Gymski (Herbert)
+
+[Design Iteration and new logo](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/22)
+- Neues Logo wurde nach Aufforderung der Professoren überarbeitet
+
+[Conversation Design Canvas](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/32)
+- Erstellung des Conversation Design Canvas auf Miro
+
+[Modifiy the webpage (Font End) – basic landing page](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/30)
+- Das Frontend wurde erstellt und ist bereit
 
 
 # Chatbot Development
+[Help Daddy](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/1)
+- Intent für Funktionen die der Bot kann
+
+[Feature: User can request challenges](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/9)
+- Intent für challenge request wurde angelegt und funktioniert
+
+[ Workout Schedule](https://github.com/ID-Start-Winter22/Team)
+- Der Intent für den Trainingsplan wurde erstellt 
+
 ## Modifizierung des Front-Ends
 Dazu war es notwendig, den Static Ordner aus dem Repository von Michael Eggers zu holen. Danach sah die Bot-Oberfläche wirklich sauber aus und der Style konnte geändert werden. Wir haben auch die HTML- und CSS-Datei geändert, um eine benutzerdefinierte Website zu erhalten.
 
@@ -28,27 +51,9 @@ Wir hatten das Challenge Feature bereits in Sprint 0, aber in dieser Iteration h
 
 <img width="870" alt="Screenshot 2022-12-15 at 18 26 00" src="https://user-images.githubusercontent.com/96564527/207927420-471482d7-bba2-4191-96f9-31b66dade209.png">
 
-## Issues
-[Help Daddy](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/1)
-- Intent für Funktionen die der Bot kann
 
-[Feature: User can request challenges](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/9)
-- Intent für challenge request wurde angelegt und funktioniert
 
-[Design Iteration and new logo](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/22)
-- Neues Logo wurde nach Aufforderung der Professoren überarbeitet
 
-[Presentation Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
-- Präsentation ist erstellt 
 
-[ Workout Schedule](https://github.com/ID-Start-Winter22/Team)
-- Der Intent für den Trainingsplan wurde erstellt 
 
-[Modifiy the webpage (Font End) – basic landing page](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/30)
-- Das Frontend wurde erstellt und ist bereit
 
-[Conversation Design Canvas](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/32)
-- Erstellung des Conversation Design Canvas auf Miro
-
-[Short Story about Bot (like movie character)](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/31)
-- Formulierung der short Story zum Chatbot Charakter Gymski (Herbert)
