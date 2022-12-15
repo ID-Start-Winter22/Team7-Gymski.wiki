@@ -20,7 +20,7 @@ After changing the front end by implementing the static folder with CSS and Java
 
 <img width="1024" alt="Screenshot 2022-12-15 at 18 23 33" src="https://user-images.githubusercontent.com/96564527/207926840-a9f725f5-215b-4832-a860-0af0d6caf783.png">
 
-## User can request challenges (+ easteregg)
+## User can request challenges (+ easter egg)
 
 We already had the challenge feature in sprint1 but in this iteration we added some more challenges and implemented an easter egg - when the user completed a challenge and reports back to the bot, the bot will print out a funny easter egg to reward the user. Optionally the user can request another challenge after that. 
 
