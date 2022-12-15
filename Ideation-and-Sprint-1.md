@@ -21,7 +21,7 @@ Nach einer Änderung des Frontends durch die Implementierung des Static Ordners 
 
 ## Nutzer kann Challenges anfordern (+ easter egg)
 
-Wir hatten das Challenge Feature bereits in Sprint0, aber in dieser Iteration haben wir einige weitere Herausforderungen hinzugefügt und ein Osterei implementiert – wenn der Benutzer eine Herausforderung abgeschlossen hat und sich beim Bot meldet, druckt der Bot ein lustiges Osterei, um den Benutzer zu belohnen. Optional kann der Benutzer danach eine weitere Herausforderung anfordern.
+Wir hatten das Challenge Feature bereits in Sprint0, aber in dieser Iteration haben wir einige weitere Herausforderungen hinzugefügt und ein EasterEgg implementiert – wenn der Benutzer eine Herausforderung abgeschlossen hat und sich beim Bot meldet, druckt der Bot ein lustiges EasterEgg, um den Benutzer zu belohnen. Optional kann der Benutzer danach eine weitere Challenge anfordern.
 
 
 <img width="942" alt="Screenshot 2022-12-15 at 18 25 17" src="https://user-images.githubusercontent.com/96564527/207927237-ea05afbd-5438-40b4-ae41-2ab7f3526cba.png">
