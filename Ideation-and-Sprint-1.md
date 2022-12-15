@@ -12,7 +12,9 @@
 - Neues Logo wurde nach Aufforderung der Professoren überarbeitet
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/116878006/204621325-ee536c00-8087-40b2-8163-c0108ec0e936.png"?raw=true" alt="Negativ_expressions"/>
+  <img src="https://user-images.githubusercontent.com/116878006/204621325-ee5
+![207933947-7ed009ad-b507-4e77-ad41-5b27c2287196]
+36c00-8087-40b2-8163-c0108ec0e936.png"?raw=true" alt="Negativ_expressions"/>
 </p>
 
 [Conversation Design Canvas](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/32)
