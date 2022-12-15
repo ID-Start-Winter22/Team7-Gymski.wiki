@@ -35,3 +35,4 @@ We already had the challenge feature in sprint1 but in this iteration we added s
 
 [AWS Server deployment](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/35)
 
+[Design Iteration and new logo](Design Iteration and new logo https://github.com/ID-Start-Winter22/Team7-Gymski/issues/22)
