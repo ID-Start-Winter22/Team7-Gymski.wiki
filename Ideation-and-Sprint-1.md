@@ -36,10 +36,12 @@ We already had the challenge feature in sprint1 but in this iteration we added s
 [AWS Server deployment](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/35)
 
 [Design Iteration and new logo](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/22)
+- Neues Logo wurde nach Aufforderung der Professoren überarbeitet
 
 [Presentation Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
 
 [ Workout Schedule](https://github.com/ID-Start-Winter22/Team)
+- der Trainingsplan wurde erstellt
 
 [Modifiy the webpage (Font End) – basic landing page](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/30)
 - Das Frontend wurde erstellt 
