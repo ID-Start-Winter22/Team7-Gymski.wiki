@@ -1,6 +1,6 @@
 # Design Elements
 [Design Dokumentation aller arbeiten](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/37)
-- Die Dokumentation des Design liegt als pdf bereit 
+- Die Dokumentation aller Arbeiten aus dem Bereich Design liegt als pdf bereit 
 
 [Presentation Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
 - Präsentation ist erstellt 
