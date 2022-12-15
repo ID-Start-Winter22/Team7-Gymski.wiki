@@ -44,5 +44,7 @@ We already had the challenge feature in sprint1 but in this iteration we added s
 [Modifiy the webpage (Font End) – basic landing page](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/30)
 
 [Conversation Design Canvas](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/32)
+- Erstellung des Conversation Design Canvas auf Miro
 
 [Short Story about Bot (like movie character)](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/31)
+- Formulierung der short Story zum Chatbot Charakter Gymski (Herbert)
