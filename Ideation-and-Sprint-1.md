@@ -11,8 +11,8 @@
 [Design Iteration and new logo](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/22)
 - Neues Logo wurde nach Aufforderung der Professoren überarbeitet
 
-
-![207933947-7ed009ad-b507-4e77-ad41-5b27c2287196](https://user-images.githubusercontent.com/116879060/207989145-187a4c8b-b797-447e-98cf-9878e3ef70f1.png)
+<p align="left">
+  <img src="https://user-images.githubusercontent.com/116879060/207989514-579e401a-597d-495c-a7ec-c4137e957b3b.png"width="200" height="200"?raw=true" alt="Negativ_expressions"/>
 
 
 [Conversation Design Canvas](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/32)
