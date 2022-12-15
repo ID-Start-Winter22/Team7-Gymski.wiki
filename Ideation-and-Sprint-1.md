@@ -36,3 +36,13 @@ We already had the challenge feature in sprint1 but in this iteration we added s
 [AWS Server deployment](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/35)
 
 [Design Iteration and new logo](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/22)
+
+[Presentation Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
+
+[ Workout Schedule](https://github.com/ID-Start-Winter22/Team
+
+[Modifiy the webpage (Font End) – basic landing page](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/30)7-Gymski/issues/2)
+
+[Conversation Design Canvas](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/32)
+
+[Short Story about Bot (like movie character)](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/31)
