@@ -8,6 +8,9 @@
 [Short Story about Bot (like movie character)](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/31)
 - Formulierung der short Story zum Chatbot Charakter Gymski (Herbert)
 
+   [short Story.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10241519/short.Story.pdf)
+
+
 [Design Iteration and new logo](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/22)
 - Neues Logo wurde nach Aufforderung der Professoren überarbeitet
 
