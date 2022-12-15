@@ -1,4 +1,4 @@
-We started our ideation process in 👉 [FigJam](https://www.figma.com/file/bHrxLzR1Sf0gWBhNWgpfcP/Gymski-Bot-Ideation?t=qAZ515Heq9uBdzlf-1)!
+Wir haben unseren Ideenfindungsprozess in 👉 [FigJam](https://www.figma.com/file/bHrxLzR1Sf0gWBhNWgpfcP/Gymski-Bot-Ideation?t=qAZ515Heq9uBdzlf-1)gestartet!
 
 ![Frame 5](https://user-images.githubusercontent.com/96564527/203988398-1724f995-1701-4c8e-bb80-647725bbf457.png)
 ![Frame 6](https://user-images.githubusercontent.com/96564527/203988400-6f84708d-88d2-4ba6-b99d-3455e4f21d34.png)
