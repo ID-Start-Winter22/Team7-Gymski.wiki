@@ -1,11 +1,11 @@
 ![Banner Sprint 1](https://user-images.githubusercontent.com/115548089/208006466-93c20477-f10f-46c0-a0b1-86206bf7debf.svg)
 
 # Dokumentation
+[Design Dokumentation aller arbeiten](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/37)
+- Die Dokumentation aller Arbeiten aus dem Bereich Design liegt als Pdf bereit
 
-   [Design Dokumentation aller arbeiten](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/37)
-   - Die Dokumentation aller Arbeiten aus dem Bereich Design liegt als Pdf bereit
-
-[Dokumentation der Arbeiten aus dem Bereich Design zu Sprint 1.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10243731/Dokumentation.der.Arbeiten.aus.dem.Bereich.Design.zu.Sprint.1.pdf)
+   [Dokumentation der Arbeiten aus dem Bereich Design zu Sprint 1.pdf](https://github.com/ID-Start-Winter22/Team7- 
+   Gymski/files/10243731/Dokumentation.der.Arbeiten.aus.dem.Bereich.Design.zu.Sprint.1.pdf)
 
 # Design Issues 
 [Presentation Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
