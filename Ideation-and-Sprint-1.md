@@ -6,10 +6,10 @@
 
    [Dokumentation der Arbeiten aus dem Bereich Design zu Sprint 1.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10243731/Dokumentation.der.Arbeiten.aus.dem.Bereich.Design.zu.Sprint.1.pdf)
 
-# Design Issues 
-[Presentation Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
+   [Presentation Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
 - Präsentation ist erstellt 
 
+# Design Issues 
 ## Short Story about Herbert (like a movie character)
 Hierfür war es notwendig, den Charakter Gymski (Herbert) zu definieren und anschließend durch Gruppenabsprache eine kurze Story zu entwickeln, die sein Leben beschreibt. Um die Story zu entwickeln, haben wir eine Stoffsammlung erstellt, die kurz und knapp beschreibt, wie wir uns Herbert vorstellen. Dank der Stichpunkte konnten wir eine ideale Story entwickeln.
 
