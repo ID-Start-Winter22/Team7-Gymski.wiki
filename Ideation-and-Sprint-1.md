@@ -1,5 +1,5 @@
 # Dokumentation 
-## Design Elements
+# Design Elements
 [Design Dokumentation aller arbeiten](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/37)
 - Die Dokumentation aller Arbeiten aus dem Bereich Design liegt als Pdf bereit 
 
@@ -28,7 +28,7 @@
 - Das Frontend wurde erstellt und ist bereit
 
 
-## Chatbot Development
+# Chatbot Development
 [Help Daddy](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/1)
 - Intent für Funktionen die der Bot kann
 
