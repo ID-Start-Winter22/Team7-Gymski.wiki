@@ -7,19 +7,20 @@
 [Presentation Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
 - Präsentation ist erstellt 
 
+## Short Story about Bot (like movie character)
 [Short Story about Bot (like movie character)](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/31)
 - Formulierung der short Story zum Chatbot Charakter Gymski (Herbert)
 
    [short Story.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10241519/short.Story.pdf)
 
-
+## Design Iteration and new logo
 [Design Iteration and new logo](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/22)
 - Neues Logo wurde nach dem Feedback von Sprint 0 überarbeitet
 
 <p align="left">
   <img src="https://user-images.githubusercontent.com/116879060/207989514-579e401a-597d-495c-a7ec-c4137e957b3b.png"width="200" height="200"?raw=true" alt="Negativ_expressions"/>
 
-
+## Conversation Design Canvas
 [Conversation Design Canvas](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/32)
 - Erstellung des Conversation Design Canvas auf Miro
 
@@ -31,9 +32,11 @@
 [Help Daddy](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/1)
 - Intent für Funktionen die der Bot kann
 
+## Feature: User can request challenges
 [Feature: User can request challenges](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/9)
 - Intent für challenge request wurde angelegt und funktioniert
 
+## Workout Schedule
 [ Workout Schedule](https://github.com/ID-Start-Winter22/Team)
 - Der Intent für den Trainingsplan wurde erstellt 
 
