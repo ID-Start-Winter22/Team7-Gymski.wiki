@@ -52,10 +52,6 @@ Dieses Issue soll dem User dabei helfen, sich zurecht zu finden und nicht verlor
 [Help Daddy](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/1)
 - Intent für Funktionen die der Bot kann
 
-## Feature: User can request challenges
-[Feature: User can request challenges](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/9)
-- Intent für challenge request wurde angelegt und funktioniert
-
 ## Workout Schedule
 [Workout Schedule ](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/2)
 - Der Intent für den Trainingsplan wurde erstellt 
@@ -85,15 +81,12 @@ Nach einer Änderung des Frontends durch die Implementierung des Static Ordners 
 
 ## Nutzer kann Challenges anfordern (+ easter egg)
 
+Wir hatten das Challenge Feature bereits in Sprint 0, aber in dieser Iteration haben wir einige weitere Herausforderungen hinzugefügt und ein EasterEgg implementiert – wenn der Benutzer eine Herausforderung abgeschlossen hat und sich beim Bot meldet, druckt der Bot ein lustiges EasterEgg, um den Benutzer zu belohnen. Optional kann der Benutzer danach eine weitere Challenge anfordern.
+
 [Challenge completed - small easter egg](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/24)
 - Das Frontend wurde angelegt und ist bereit
 
-Wir hatten das Challenge Feature bereits in Sprint 0, aber in dieser Iteration haben wir einige weitere Herausforderungen hinzugefügt und ein EasterEgg implementiert – wenn der Benutzer eine Herausforderung abgeschlossen hat und sich beim Bot meldet, druckt der Bot ein lustiges EasterEgg, um den Benutzer zu belohnen. Optional kann der Benutzer danach eine weitere Challenge anfordern.
-
-
-<img width="942" alt="Screenshot 2022-12-15 at 18 25 17" src="https://user-images.githubusercontent.com/96564527/207927237-ea05afbd-5438-40b4-ae41-2ab7f3526cba.png">
-
-<img width="870" alt="Screenshot 2022-12-15 at 18 26 00" src="https://user-images.githubusercontent.com/96564527/207927420-471482d7-bba2-4191-96f9-31b66dade209.png">
+![grafik](https://user-images.githubusercontent.com/115548089/208021536-3ef7e1ee-4d10-4196-9dd5-bbfec2b06ef2.png)
 
 
 
