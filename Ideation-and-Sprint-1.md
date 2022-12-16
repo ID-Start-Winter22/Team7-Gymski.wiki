@@ -52,8 +52,7 @@ Dieses Issue soll dem User dabei helfen, sich zurecht zu finden und nicht verlor
 [Feature: User can request challenges](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/9)
 - Intent für challenge request wurde angelegt und funktioniert
 
-## Workout Schedule
-[ Workout Schedule](https://github.com/ID-Start-Winter22/Team)
+[Workout Schedule ](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/2)
 - Der Intent für den Trainingsplan wurde erstellt 
 
 ## Modifizierung des Front-Ends
