@@ -53,6 +53,8 @@ css-snippet
 
 ## Gym Playlist Feature
 
+[Gym Playlist - Spotify API or YouTube Playlist](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/28)
+
 Nach einer Änderung des Frontends durch die Implementierung des Static Ordners mit CSS- und Javascript-Dateien war es nun möglich, Videos von YouTube in eine Bot-Nachricht einzubetten. Dies geschieht durch das Schreiben einer zusätzlichen Codezeile mit dem Keyword "attachment" und einem YouTube-Link. (Tipp: zuerst war das Video nicht sichtbar und erst nach Hinzufügen des Keyword "embed" im YouTube-Link gab der Bot erfolgreich die gewünschte Nachricht aus.
 
 <img width="1024" alt="Screenshot 2022-12-15 at 18 23 33" src="https://user-images.githubusercontent.com/96564527/207926840-a9f725f5-215b-4832-a860-0af0d6caf783.png">
