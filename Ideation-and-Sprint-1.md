@@ -17,6 +17,7 @@ Hierfür war es notwendig, den Charakter Gymski (Herbert) zu definieren und ansc
 
    [short Story.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10241519/short.Story.pdf)
 
+
 ## Design Iteration and new logo
 Dafür hat jedes Mitglied aus der Gruppe Skizzen erstellt, die als mögliches Logo in Frage kommen. Nachdem die Logos digitalisiert wurden, wurde darüber  demokratisch abgestimmt, welches Logo zum Schluss die Marke Gymski repräsentieren soll.
 
@@ -26,6 +27,7 @@ Dafür hat jedes Mitglied aus der Gruppe Skizzen erstellt, die als mögliches Lo
 <p align="left">
   <img src="https://user-images.githubusercontent.com/116879060/207989514-579e401a-597d-495c-a7ec-c4137e957b3b.png"width="200" height="200"?raw=true" alt="Negativ_expressions"/>
 
+
 ## Conversation Design Canvas und Worksheet 
 Um das Verhalten des Chatbots zu definieren, wurde das Conversation Design Canvas und Wokrsheet ausgefüllt und entsprechend den Vorgaben aus Sprint 0 angepasst und verbessert. Mit Hilfe des Worksheets kann man gut nachvollziehen, wie sich der Chatbot in einer Unterhaltung verhält. Besonders wichtig ist hierbei der Tone of Voice, aber auch die charakteristischen Merkmale sollten nicht zu sehr in Vergessenheit geraten. Zu Beginn definierte das Team, welche Stärken und Schwächen der Chatbot aufweist. Zukünftig sollen die Schwächen möglichst effizient geschmälert werden.
 
@@ -33,6 +35,7 @@ Um das Verhalten des Chatbots zu definieren, wurde das Conversation Design Canva
 - Erstellung des Conversation Design Canvas auf Miro
 
   https://miro.com/app/board/uXjVP-pEp8g=/
+
 
 ## Dialog Examples
 Um dem User das bestmögliche Erlebnis mit Gymski zu bieten, erstellte das Team ein Dialogkonzept, welches eine realistische Konversation zwischen dem User und Herbert darstellt. Die Dialoge zeigen außerdem, die Funktionen des Chatbots in vollem Umfang und wie sich mögliche Dialoge in Zukunft ergänzen lassen könnten.
@@ -51,11 +54,13 @@ Dieses Issue soll dem User dabei helfen, sich zurecht zu finden und nicht verlor
 
 ![grafik](https://user-images.githubusercontent.com/115548089/208020530-11916de3-fdf9-491d-b38a-47f7378aeacc.png)
 
+
 ## Workout Schedule
 Das "Workout Schedule Issue" dient dazu, dem User einen vorgefertigten Trainingsplan zu erstellen, wobei er mit Hilfe der eingebetteten Videos dem Workout direkt im Chat folgen kann, ohne dabei auf die Youtube Seite gehen zu müssen.
 
 [Workout Schedule ](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/2)
 - Der Intent für den Trainingsplan wurde erstellt 
+
 
 ## Modifizierung des Front-Ends
 Dazu war es notwendig, den Static Ordner aus dem Repository von Michael Eggers zu holen. Danach sah die Bot-Oberfläche wirklich sauber aus und der Style konnte geändert werden. Wir haben auch die HTML- und CSS-Datei geändert, um eine benutzerdefinierte Website zu erhalten.
@@ -71,6 +76,7 @@ css-snippet
 
 <img width="942" alt="Screenshot 2022-12-15 at 18 22 15" src="https://user-images.githubusercontent.com/96564527/207926598-39a2d014-e736-4905-ac67-85fa6643bef3.png">
 
+
 ## Gym Playlist Feature
 
 [Gym Playlist - Spotify API or YouTube Playlist](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/28)
@@ -79,6 +85,7 @@ css-snippet
 Nach einer Änderung des Frontends durch die Implementierung des Static Ordners mit CSS- und Javascript-Dateien war es nun möglich, Videos von YouTube in eine Bot-Nachricht einzubetten. Dies geschieht durch das Schreiben einer zusätzlichen Codezeile mit dem Keyword "attachment" und einem YouTube-Link. (Tipp: zuerst war das Video nicht sichtbar und erst nach Hinzufügen des Keyword "embed" im YouTube-Link gab der Bot erfolgreich die gewünschte Nachricht aus.
 
 <img width="1024" alt="Screenshot 2022-12-15 at 18 23 33" src="https://user-images.githubusercontent.com/96564527/207926840-a9f725f5-215b-4832-a860-0af0d6caf783.png">
+
 
 ## Nutzer kann Challenges anfordern (+ easter egg)
 
