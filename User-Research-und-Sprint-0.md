@@ -1,4 +1,3 @@
-Wir haben unseren Ideenfindungsprozess in 👉 [FigJam](https://www.figma.com/file/bHrxLzR1Sf0gWBhNWgpfcP/Gymski-Bot-Ideation?t=qAZ515Heq9uBdzlf-1) gestartet!
 
 ![Frame 5](https://user-images.githubusercontent.com/96564527/203988398-1724f995-1701-4c8e-bb80-647725bbf457.png)
 ![Frame 6](https://user-images.githubusercontent.com/96564527/203988400-6f84708d-88d2-4ba6-b99d-3455e4f21d34.png)
@@ -18,3 +17,5 @@ Wir haben unseren Ideenfindungsprozess in 👉 [FigJam](https://www.figma.com/fi
 ![Frame 20](https://user-images.githubusercontent.com/96564527/203988430-7d94a20e-cd35-424d-9bfd-27c6f2dfcb37.png)
 ![Frame 21](https://user-images.githubusercontent.com/96564527/203988435-594b5c18-defa-4171-93f1-24aab0318185.png)
 ![Frame 22](https://user-images.githubusercontent.com/96564527/203988437-ea3e7f6e-b094-4c16-83cb-70ad143d4564.png)
+
+Wir haben unseren Ideenfindungsprozess in 👉 [FigJam](https://www.figma.com/file/bHrxLzR1Sf0gWBhNWgpfcP/Gymski-Bot-Ideation?t=qAZ515Heq9uBdzlf-1) gestartet!
