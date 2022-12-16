@@ -35,10 +35,10 @@ Um das Verhalten des Chatbots zu definieren, wurde das Conversation Design Canva
   https://miro.com/app/board/uXjVP-pEp8g=/
 
 ## Dialog Examples
+Um dem User das bestmögliche Erlebnis mit Gymski zu bieten, erstellte das Team ein Dialogkonzept, welches eine realistische Konversation zwischen dem User und Herbert darstellt. Die Dialoge zeigen außerdem, die Funktionen des Chatbots in vollem Umfang und wie sich mögliche Dialoge in Zukunft ergänzen lassen könnten.
+
 [Dialog Examples](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/38)
 - Dialog Beispiele wurden erstellt und liegen bereit 
-
-
 
 # Development Issues
 ## Help Daddy
