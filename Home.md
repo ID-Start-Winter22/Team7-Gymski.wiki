@@ -1,4 +1,5 @@
 # Willkommen zu Gymski
+![Gymski_Banner_Final](https://user-images.githubusercontent.com/115548089/208004212-5072cc06-8313-47a1-a719-25f7a18ef502.svg)
 
 Du kannst die Präsentation 👉 [hier](https://github.com/ID-Start-Winter22/chat-team-7/files/10092894/Gymski.Presentation.Sprint.0.pdf) herunterladen.
 
