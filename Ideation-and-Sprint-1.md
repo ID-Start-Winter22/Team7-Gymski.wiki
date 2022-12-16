@@ -1,4 +1,4 @@
-![Banner Sprint 1](https://user-images.githubusercontent.com/115548089/208006043-393e7481-c152-4013-8a36-e10608726098.svg)
+![Banner Sprint 1](https://user-images.githubusercontent.com/115548089/208006466-93c20477-f10f-46c0-a0b1-86206bf7debf.svg)
 
 # Dokumentation
 
