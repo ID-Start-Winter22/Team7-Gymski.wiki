@@ -31,6 +31,7 @@ Dafür hat jedes Mitglied aus der Gruppe Skizzen erstellt, die als mögliches Lo
 <p align="left">
   <img src="https://user-images.githubusercontent.com/116879060/207989514-579e401a-597d-495c-a7ec-c4137e957b3b.png"width="200" height="200"?raw=true" alt="Negativ_expressions"/>
 
+![Frame 26](https://user-images.githubusercontent.com/96564527/208049770-23713c5f-327c-461b-b8fb-7eb4d99b572f.png)
 
 ## Conversation Design Canvas und Worksheet 
 Um das Verhalten des Chatbots zu definieren, wurde das Conversation Design Canvas und Wokrsheet ausgefüllt und entsprechend den Vorgaben aus Sprint 0 angepasst und verbessert. Mit Hilfe des Worksheets kann man gut nachvollziehen, wie sich der Chatbot in einer Unterhaltung verhält. Besonders wichtig ist hierbei der Tone of Voice, aber auch die charakteristischen Merkmale sollten nicht zu sehr in Vergessenheit geraten. Zu Beginn definierte das Team, welche Stärken und Schwächen der Chatbot aufweist. Zukünftig sollen die Schwächen möglichst effizient geschmälert werden.
