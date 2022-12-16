@@ -13,7 +13,7 @@
 Hierfür war es notwendig, den Charakter Gymski (Herbert) zu definieren und anschließend durch Gruppenabsprache eine kurze Story zu entwickeln, die sein Leben beschreibt. Um die Story zu entwickeln, haben wir eine Stoffsammlung erstellt, die kurz und knapp beschreibt, wie wir uns Herbert vorstellen. Dank der Stichpunkte konnten wir eine ideale Story entwickeln.
 
 [Short Story about Bot (like movie character)](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/31)
-- Formulierung der short Story zum Chatbot Charakter Gymski (Herbert)
+- Formulierung der short Story zum Chatbot Charakter GHerbert
 
    [short Story.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10241519/short.Story.pdf)
 
