@@ -1,6 +1,6 @@
 ![Banner Sprint 1](https://user-images.githubusercontent.com/115548089/208006466-93c20477-f10f-46c0-a0b1-86206bf7debf.svg)
 
-Erweiterte Präsentation zu Sprint 1[Gymski Präsi.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10244907/Gymski.Prasi.pdf)
+Erweiterte Präsentation zu Sprint 1 [Gymski Präsi.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10244907/Gymski.Prasi.pdf)
 
 
 # Dokumentation
