@@ -18,6 +18,8 @@ Hierfür war es notwendig, den Charakter Gymski (Herbert) zu definieren und ansc
    [short Story.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10241519/short.Story.pdf)
 
 ## Design Iteration and new logo
+Dafür hat jedes Mitglied aus der Gruppe Skizzen erstellt, die als mögliches Logo in Frage kommen. Nachdem die Logos digitalisiert wurden, wurde darüber  demokratisch abgestimmt, welches Logo zum Schluss die Marke Gymski repräsentieren soll.
+
 [Design Iteration and new logo](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/22)
 - Neues Logo wurde nach dem Feedback von Sprint 0 überarbeitet
 
