@@ -66,6 +66,7 @@ Nach einer Änderung des Frontends durch die Implementierung des Static Ordners 
 ## Nutzer kann Challenges anfordern (+ easter egg)
 
 [Challenge completed - small easter egg](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/24)
+- Das Frontend wurde angelegt und ist bereit
 
 Wir hatten das Challenge Feature bereits in Sprint 0, aber in dieser Iteration haben wir einige weitere Herausforderungen hinzugefügt und ein EasterEgg implementiert – wenn der Benutzer eine Herausforderung abgeschlossen hat und sich beim Bot meldet, druckt der Bot ein lustiges EasterEgg, um den Benutzer zu belohnen. Optional kann der Benutzer danach eine weitere Challenge anfordern.
 
