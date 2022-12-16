@@ -53,6 +53,7 @@ Um dem User das bestmögliche Erlebnis mit Gymski zu bieten, erstellte das Team 
 <img width="300" alt="bild 1" src="https://user-images.githubusercontent.com/116879060/208020188-9a26047f-7c6f-4ea1-8efa-623c8d774c7b.png">
 
 ![Frame 23](https://user-images.githubusercontent.com/96564527/208049753-5fa5631a-3d39-4797-b0d3-11af0ad23424.png)
+![Dialog 3](https://user-images.githubusercontent.com/115548089/207990190-a7a83f22-1886-44bb-9517-585ce2e96dae.png)
 
 # Development Issues
 ## Help Daddy
