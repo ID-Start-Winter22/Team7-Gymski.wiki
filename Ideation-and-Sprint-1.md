@@ -2,7 +2,8 @@
 [Design Dokumentation aller arbeiten](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/37)
 - Die Dokumentation aller Arbeiten aus dem Bereich Design liegt als Pdf bereit
 
-# Design Elements
+# Issus
+## Design Elements
 [Presentation Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
 - Präsentation ist erstellt 
 
@@ -28,7 +29,7 @@
 - Das Frontend wurde erstellt und ist bereit
 
 
-# Chatbot Development
+## Chatbot Development
 [Help Daddy](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/1)
 - Intent für Funktionen die der Bot kann
 
