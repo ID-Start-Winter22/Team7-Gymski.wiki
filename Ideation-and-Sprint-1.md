@@ -3,7 +3,7 @@
 - Die Dokumentation aller Arbeiten aus dem Bereich Design liegt als Pdf bereit
 
 # Issus
-# Design Elements
+# Design 
 [Presentation Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
 - Präsentation ist erstellt 
 
@@ -28,7 +28,7 @@
 
 
 
-# Chatbot Development
+# Development
 ## Help Daddy
 [Help Daddy](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/1)
 - Intent für Funktionen die der Bot kann
