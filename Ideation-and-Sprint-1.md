@@ -40,10 +40,6 @@ Um das Verhalten des Chatbots zu definieren, wurde das Conversation Design Canva
 
 ![Frame 27](https://user-images.githubusercontent.com/96564527/208049774-4accaddc-f49f-4843-9e5d-74ad58c59a44.png)
 
-![Dialog 1](https://user-images.githubusercontent.com/115548089/207989926-d1de0e22-e2b5-48f0-9fc7-4581c59e8f67.png)
-
-![Dialog 2](https://user-images.githubusercontent.com/115548089/207990008-de3e0f7c-1493-422f-962b-ab571b6531f0.png)
-
 ## Dialog Examples
 Um dem User das bestmögliche Erlebnis mit Gymski zu bieten, erstellte das Team ein Dialogkonzept, welches eine realistische Konversation zwischen dem User und Herbert darstellt. Die Dialoge zeigen außerdem, die Funktionen des Chatbots in vollem Umfang und wie sich mögliche Dialoge in Zukunft ergänzen lassen könnten.
 
@@ -53,6 +49,8 @@ Um dem User das bestmögliche Erlebnis mit Gymski zu bieten, erstellte das Team 
 <img width="300" alt="bild 1" src="https://user-images.githubusercontent.com/116879060/208020188-9a26047f-7c6f-4ea1-8efa-623c8d774c7b.png">
 
 ![Frame 23](https://user-images.githubusercontent.com/96564527/208049753-5fa5631a-3d39-4797-b0d3-11af0ad23424.png)
+![Dialog 1](https://user-images.githubusercontent.com/115548089/207989926-d1de0e22-e2b5-48f0-9fc7-4581c59e8f67.png)
+![Dialog 2](https://user-images.githubusercontent.com/115548089/207990008-de3e0f7c-1493-422f-962b-ab571b6531f0.png)
 ![Dialog 3](https://user-images.githubusercontent.com/115548089/207990190-a7a83f22-1886-44bb-9517-585ce2e96dae.png)
 
 # Development Issues
