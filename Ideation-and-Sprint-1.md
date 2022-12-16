@@ -52,6 +52,8 @@ Dieses Issue soll dem User dabei helfen, sich zurecht zu finden und nicht verlor
 ![grafik](https://user-images.githubusercontent.com/115548089/208020530-11916de3-fdf9-491d-b38a-47f7378aeacc.png)
 
 ## Workout Schedule
+Das "Workout Schedule Issue" dient dazu, dem User einen vorgefertigten Trainingsplan zu erstellen, wobei er mit Hilfe der eingebetteten Videos dem Workout direkt im Chat folgen kann, ohne dabei auf die Youtube Seite gehen zu müssen.
+
 [Workout Schedule ](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/2)
 - Der Intent für den Trainingsplan wurde erstellt 
 
