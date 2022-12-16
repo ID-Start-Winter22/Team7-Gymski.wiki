@@ -1,4 +1,7 @@
-# Dokumentation 
+![Banner Sprint 1](https://user-images.githubusercontent.com/115548089/208006043-393e7481-c152-4013-8a36-e10608726098.svg)
+
+# Dokumentation
+
 [Design Dokumentation aller arbeiten](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/37)
 - Die Dokumentation aller Arbeiten aus dem Bereich Design liegt als Pdf bereit
 
