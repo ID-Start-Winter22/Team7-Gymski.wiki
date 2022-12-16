@@ -28,6 +28,10 @@
 
   https://miro.com/app/board/uXjVP-pEp8g=/
 
+## Dialog Examples
+[Dialog Examples](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/38)
+- Dialog Beispiele wurden erstellt und liegen bereit 
+
 
 
 # Development Issues
