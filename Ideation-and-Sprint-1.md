@@ -10,6 +10,7 @@
 - Präsentation ist erstellt 
 
 ## Short Story about Bot (like movie character)
+Hierfür war es notwendig, den Charakter Gymski (Herbert) zu definieren und anschließend durch Gruppenabsprache eine kurze Story zu entwickeln, die sein Leben beschreibt.
 [Short Story about Bot (like movie character)](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/31)
 - Formulierung der short Story zum Chatbot Charakter Gymski (Herbert)
 
