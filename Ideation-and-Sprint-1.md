@@ -83,6 +83,7 @@ css-snippet
 
 <img width="942" alt="Screenshot 2022-12-15 at 18 22 15" src="https://user-images.githubusercontent.com/96564527/207926598-39a2d014-e736-4905-ac67-85fa6643bef3.png">
 
+![Frame 28](https://user-images.githubusercontent.com/96564527/208049777-ebf0156c-5ec7-4924-9714-80e19075053d.png)
 
 ## Gym Playlist Feature
 
