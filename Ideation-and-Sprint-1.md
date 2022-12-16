@@ -25,8 +25,6 @@
 
   https://miro.com/app/board/uXjVP-pEp8g=/
 
-[Modifiy the webpage (Font End) – basic landing page](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/30)
-- Das Frontend wurde erstellt und ist bereit
 
 
 ## Chatbot Development
@@ -41,6 +39,9 @@
 
 ## Modifizierung des Front-Ends
 Dazu war es notwendig, den Static Ordner aus dem Repository von Michael Eggers zu holen. Danach sah die Bot-Oberfläche wirklich sauber aus und der Style konnte geändert werden. Wir haben auch die HTML- und CSS-Datei geändert, um eine benutzerdefinierte Website zu erhalten.
+
+[Modifiy the webpage (Font End) – basic landing page](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/30)
+- Das Frontend wurde erstellt und ist bereit
 
 html-snippet
 
