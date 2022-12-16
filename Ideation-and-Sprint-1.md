@@ -44,6 +44,7 @@ Um dem User das bestmögliche Erlebnis mit Gymski zu bieten, erstellte das Team 
 
 # Development Issues
 ## Help Daddy
+Dieses Issue soll dem User dabei helfen, sich zurecht zu finden und nicht verloren zu gehen. Er kann mit einer simplen Nachricht wie "help" den Chatbot fragen, welche Funktionen ihm zur Verfügung stehen. 
 [Help Daddy](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/1)
 - Intent für Funktionen die der Bot kann
 
