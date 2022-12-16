@@ -19,7 +19,7 @@
 <p align="left">
   <img src="https://user-images.githubusercontent.com/116879060/207989514-579e401a-597d-495c-a7ec-c4137e957b3b.png"width="200" height="200"?raw=true" alt="Negativ_expressions"/>
 
-## Conversation Design Canvas
+## Conversation Design Canvas und Worksheet 
 [Conversation Design Canvas](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/32)
 - Erstellung des Conversation Design Canvas auf Miro
 
