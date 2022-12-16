@@ -40,7 +40,7 @@ Um dem User das bestmögliche Erlebnis mit Gymski zu bieten, erstellte das Team 
 [Dialog Examples](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/38)
 - Dialog Beispiele wurden erstellt und liegen bereit
 
-[Nutzer Dialoge.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10242584/Nutzer.Dialoge.pdf)
+<img width="161" alt="Screenshot 2022-12-16 050251" src="https://user-images.githubusercontent.com/116879060/208019623-11c8a869-cd65-4ada-bf6e-a88ca9c7771a.png">
 
 # Development Issues
 ## Help Daddy
