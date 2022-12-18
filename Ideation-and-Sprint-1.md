@@ -90,6 +90,8 @@ Dazu war es notwendig, den Static Ordner aus dem Repository von Michael Eggers z
 [Modifiy the webpage (Font End) – basic landing page](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/30)
 - Das Frontend wurde erstellt und ist bereit
 
+![Frame 28](https://user-images.githubusercontent.com/96564527/208049777-ebf0156c-5ec7-4924-9714-80e19075053d.png)
+
 html-snippet
 
 <img width="1021" alt="Screenshot 2022-12-15 at 18 16 24" src="https://user-images.githubusercontent.com/96564527/207925606-98741e49-7880-433a-99e3-2fa9d399b9bf.png"> 
@@ -98,7 +100,6 @@ css-snippet
 
 <img width="942" alt="Screenshot 2022-12-15 at 18 22 15" src="https://user-images.githubusercontent.com/96564527/207926598-39a2d014-e736-4905-ac67-85fa6643bef3.png">
 
-![Frame 28](https://user-images.githubusercontent.com/96564527/208049777-ebf0156c-5ec7-4924-9714-80e19075053d.png)
 
 ## Gym Playlist Feature
 
