@@ -59,14 +59,6 @@ Um dem User das bestmögliche Erlebnis mit Gymski zu bieten, erstellte das Team 
 ![Frame 23](https://user-images.githubusercontent.com/96564527/208049753-5fa5631a-3d39-4797-b0d3-11af0ad23424.png)
 
 # Development Issues
-## Help Message
-Dieses Issue soll dem User dabei helfen, sich zurecht zu finden und nicht verloren zu gehen. Er kann mit einer simplen Nachricht wie "help" den Chatbot fragen, welche Funktionen ihm zur Verfügung stehen. Somit können wir dem User immer garantieren, eine Hilfestellung zu erhalten.
-
-[Help Daddy](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/1)
-- Intent für Funktionen die der Bot kann
-
-![grafik](https://user-images.githubusercontent.com/115548089/208020530-11916de3-fdf9-491d-b38a-47f7378aeacc.png)
-
 ## Error Message und Entschuldigung
 
 Bisher haben wir folgende Nachrichten entworfen, die der Bot im Falle eines Errors ausgibt und sich angemessen beim User für seine Unvollständigkeit entschuldigt. Auf Beleidigungen soll er auch reagieren können. 
@@ -76,6 +68,14 @@ Bisher haben wir folgende Nachrichten entworfen, die der Bot im Falle eines Erro
 - Conversation für Error und Apology wurde erstellt  
 
 ![Screenshot 2022-12-18 at 09 12 25](https://user-images.githubusercontent.com/96564527/208288038-4bf05763-ac00-408d-8213-5b0b158addab.png)
+
+## Help Message
+Dieses Issue soll dem User dabei helfen, sich zurecht zu finden und nicht verloren zu gehen. Er kann mit einer simplen Nachricht wie "help" den Chatbot fragen, welche Funktionen ihm zur Verfügung stehen. Somit können wir dem User immer garantieren, eine Hilfestellung zu erhalten.
+
+[Help Daddy](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/1)
+- Intent für Funktionen die der Bot kann
+
+![grafik](https://user-images.githubusercontent.com/115548089/208020530-11916de3-fdf9-491d-b38a-47f7378aeacc.png)
 
 ## Workout Schedule
 Das "Workout Schedule Issue" dient dazu, dem User einen vorgefertigten Trainingsplan zu erstellen, wobei er mit Hilfe der eingebetteten Videos dem Workout direkt im Chat folgen kann, ohne dabei auf die Youtube Seite gehen zu müssen.
