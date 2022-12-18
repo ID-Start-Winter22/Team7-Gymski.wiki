@@ -63,7 +63,12 @@ Dieses Issue soll dem User dabei helfen, sich zurecht zu finden und nicht verlor
 ![grafik](https://user-images.githubusercontent.com/115548089/208020530-11916de3-fdf9-491d-b38a-47f7378aeacc.png)
 
 ## Error Message und Entschuldigung
+
 Bisher haben wir folgende Nachrichten entworfen, die der Bot im Falle eines Errors ausgibt und sich angemessen beim User für seine Unvollständigkeit entschuldigt. Auf Beleidigungen soll er auch reagieren können. 
+
+[Conversation Error / Apology](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/33)
+
+- Conversation für Error und Apology wurde erstellt  
 
 ![Screenshot 2022-12-18 at 09 12 25](https://user-images.githubusercontent.com/96564527/208288038-4bf05763-ac00-408d-8213-5b0b158addab.png)
 
