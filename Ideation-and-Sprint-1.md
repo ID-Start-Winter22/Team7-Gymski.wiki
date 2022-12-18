@@ -50,10 +50,6 @@ Um dem User das bestmögliche Erlebnis mit Gymski zu bieten, erstellte das Team 
 - Dialog Beispiele wurden erstellt und liegen bereit
 
 ![Frame 23](https://user-images.githubusercontent.com/96564527/208049753-5fa5631a-3d39-4797-b0d3-11af0ad23424.png)
-![Dialog 1](https://user-images.githubusercontent.com/115548089/207989926-d1de0e22-e2b5-48f0-9fc7-4581c59e8f67.png)
-![Dialog 2](https://user-images.githubusercontent.com/115548089/207990008-de3e0f7c-1493-422f-962b-ab571b6531f0.png)
-![Dialog 3](https://user-images.githubusercontent.com/115548089/207990190-a7a83f22-1886-44bb-9517-585ce2e96dae.png)
-![Dialog 4](https://user-images.githubusercontent.com/115548089/207990395-fd922785-ddcd-41cc-9101-00c6845777f7.png)
 
 # Development Issues
 ## Help Message
