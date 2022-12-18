@@ -7,12 +7,15 @@
    [Dokumentation der Arbeiten aus dem Bereich Design zu Sprint 1.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10243731/Dokumentation.der.Arbeiten.aus.dem.Bereich.Design.zu.Sprint.1.pdf)
  
 ## Präsentation
+- Präsentation ist erstellt und erweitert worden 
 
-- Präsentation ist erstellt 
+[Erweiterte Präsentation zu Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
+
+- Vollständige Präsentation 
 
    [Gymski.Präsi.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10253617/Gymski.Prasi.pdf)
 
-   [Erweiterte Präsentation zu Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
+
 
 # Design Issues 
 ## Short Story about Herbert (like a movie character)
