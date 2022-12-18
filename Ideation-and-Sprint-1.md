@@ -54,7 +54,7 @@ Um dem User das bestmögliche Erlebnis mit Gymski zu bieten, erstellte das Team 
 [Dialog Examples](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/38)
 - Dialog Beispiele wurden erstellt und liegen bereit
 
-   [Dialoge_gesammelt_.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10253910/Dialoge_gesammelt_.pdf)
+   [Dialoge_gesammelt_.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10254442/Dialoge_gesammelt_.pdf)
 
 ![Dialoge_gesammelt_-1_Seite_1](https://user-images.githubusercontent.com/116879060/208302294-20e909e2-26ff-413e-b0c1-eb4e6c6b60de.png)
 
