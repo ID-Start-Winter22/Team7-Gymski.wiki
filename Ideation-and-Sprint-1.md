@@ -7,7 +7,7 @@
    [Dokumentation der Arbeiten aus dem Bereich Design zu Sprint 1.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10243731/Dokumentation.der.Arbeiten.aus.dem.Bereich.Design.zu.Sprint.1.pdf)
  
 ## Präsentation
-- Die Präsentation wurde erstellt und umfasst die Dokumentation aller Arbeiten inklusive Erweiterung für Sprint 1
+- Die Präsentation wurde erstellt und umfasst die Dokumentation aller Arbeiten inklusive den Erweiterungen für Sprint 1
 
 [Erweiterte Präsentation zu Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
 
