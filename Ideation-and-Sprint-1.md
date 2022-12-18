@@ -4,6 +4,8 @@
 [Design Dokumentation aller arbeiten](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/37)
 - Die schriftliche Dokumentation aller Arbeiten aus dem Bereich Design liegt als Pdf bereit
 
+   [Sprint 1_gymski.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10254502/Sprint.1_gymski.pdf)
+
    [Dokumentation der Arbeiten aus dem Bereich Design zu Sprint 1.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10243731/Dokumentation.der.Arbeiten.aus.dem.Bereich.Design.zu.Sprint.1.pdf)
  
 ## Präsentation
