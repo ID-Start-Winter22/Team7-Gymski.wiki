@@ -66,9 +66,11 @@ Um dem User das bestmögliche Erlebnis mit Gymski zu bieten, erstellte das Team 
 
 ![Dialoge_gesammelt_-1_Seite_4](https://user-images.githubusercontent.com/116879060/208302365-4ac58362-970a-4b0d-a3c0-bdef73890c41.png)
 
-![Dialoge_gesammelt_-1_Seite_5](https://user-images.githubusercontent.com/116879060/208302367-bddb8621-7c64-495f-8ebd-1c0428968183.png)
+![Dialoge_gesammelt_-1_Seite_5](https://user-images.githubusercontent.com/116879060/208316150-69379590-d25e-4adf-968f-402a901cd328.png)
 
-![Dialoge_gesammelt_-1_Seite_6](https://user-images.githubusercontent.com/116879060/208302368-a0fb253b-0192-444a-ae47-2929c7536420.png)
+![Sprint_1_gymski_Seite_11](https://user-images.githubusercontent.com/116879060/208316160-3092d172-478a-48f3-881e-668973180c39.png)
+
+![Sprint_1_gymski_Seite_12](https://user-images.githubusercontent.com/116879060/208316166-12d7cb4f-477e-489c-82df-3526a32a9aa8.png)
 
 # Development Issues
 ## Error Message und Entschuldigung
