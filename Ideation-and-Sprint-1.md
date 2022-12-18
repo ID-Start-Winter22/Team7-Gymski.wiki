@@ -56,7 +56,17 @@ Um dem User das bestmögliche Erlebnis mit Gymski zu bieten, erstellte das Team 
 
    [Dialoge_gesammelt_.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10253910/Dialoge_gesammelt_.pdf)
 
-![Frame 23](https://user-images.githubusercontent.com/96564527/208049753-5fa5631a-3d39-4797-b0d3-11af0ad23424.png)
+![Dialoge_gesammelt_-1_Seite_1](https://user-images.githubusercontent.com/116879060/208302294-20e909e2-26ff-413e-b0c1-eb4e6c6b60de.png)
+
+![Dialoge_gesammelt_-1_Seite_2](https://user-images.githubusercontent.com/116879060/208302300-01c0577f-b2d2-4695-8295-530799e043d0.png)
+
+![Dialoge_gesammelt_-1_Seite_3](https://user-images.githubusercontent.com/116879060/208302359-688bf7d8-71fc-4ba3-80f5-b1137a7c5f8f.png)
+
+![Dialoge_gesammelt_-1_Seite_4](https://user-images.githubusercontent.com/116879060/208302365-4ac58362-970a-4b0d-a3c0-bdef73890c41.png)
+
+![Dialoge_gesammelt_-1_Seite_5](https://user-images.githubusercontent.com/116879060/208302367-bddb8621-7c64-495f-8ebd-1c0428968183.png)
+
+![Dialoge_gesammelt_-1_Seite_6](https://user-images.githubusercontent.com/116879060/208302368-a0fb253b-0192-444a-ae47-2929c7536420.png)
 
 # Development Issues
 ## Error Message und Entschuldigung
