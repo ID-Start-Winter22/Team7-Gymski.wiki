@@ -6,10 +6,10 @@
 - Die Dokumentation aller Arbeiten aus dem Bereich Design liegt als Pdf bereit
 
    [Dokumentation der Arbeiten aus dem Bereich Design zu Sprint 1.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10243731/Dokumentation.der.Arbeiten.aus.dem.Bereich.Design.zu.Sprint.1.pdf)
-   
-   [Erweiterte Präsentation zu Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
-
+ 
 - Präsentation ist erstellt 
+
+   [Erweiterte Präsentation zu Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
 
 # Design Issues 
 ## Short Story about Herbert (like a movie character)
