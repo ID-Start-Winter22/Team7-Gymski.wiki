@@ -1,5 +1,7 @@
-## Dokumentation
+# Dokumentation
 ## Präsentation
-## Dialog 
-## Backend
+# Design Issues
+## Dialog
 ## Usability Testing 
+# Development Issues
+## Backend
