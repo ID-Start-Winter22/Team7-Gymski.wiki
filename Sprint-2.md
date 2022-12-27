@@ -1,6 +1,6 @@
 ![Banner_Sprint_2](https://user-images.githubusercontent.com/116879060/208989512-8dc9552b-e797-4736-b51c-f797507061f9.svg)
 # Dokumentation
-- Die schriftliche Dokumentation aller Abeiten aus dem Bereich Design liegt als Pdf bereit
+- Die schriftliche Dokumentation aller Designergebnisse liegt als Pdf bereit
 ## Präsentation
 - Die Präsentation wurde erstellt und umfasst die Dokumente aller Arbeiten inklusive den Erweiterungen für Sprint 2 
 ## Pitch Video 
