@@ -10,6 +10,7 @@ Um dem User das bestmögliche Erlebnis mit Gymski zu bieten, erstellte das Team 
 # Design Issues
 ## Dialog
 ## Usability Testing 
+Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben wir ein Konzept für Usability-Tests erstellt. Während der Prototyp- und Testphase beobachteten wir unsere Probanden und analysierten ihre Reaktionen und Rückmeldungen. Basierend auf diesen Erkenntnissen haben wir Gymski verbessert und weiterentwickelt.    
 
 [Usability Testing](https://github.com/orgs/ID-Start-Winter22/projects/15/views/1)
 
