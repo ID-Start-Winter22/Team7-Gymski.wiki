@@ -12,6 +12,8 @@ Um unseren Nutzern das bestmögliche Erlebnis mit Gymski zu bieten, haben wir ei
 ## Design Iteration
 In Sprint 1 haben wir das Design von den Items (Look&Feel): Icons, dem Bot Namen, dem Charakter und der Tone-of-voice iteriert und weiterentwickelt. Aufgrund der Bewertung aus diesem Sprint sehen wir keine Notwendigkeit, weitere Änderungen am Design vorzunehmen. Wir sind der Meinung, dass das aktuelle Design gut funktioniert und es keine Anpassungen benötigt. 
 
+   [Ideation and Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/wiki/Ideation-and-Sprint-1)
+
    - Design Iteration wurde in Sprint 1 weiterentwickelt und liegt unter "Ideation and Sprint 1" bereit
  
 ## Usability Testing 
