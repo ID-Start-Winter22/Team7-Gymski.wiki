@@ -17,7 +17,7 @@ Um unseren Nutzern das bestmögliche Erlebnis mit Gymski zu bieten, haben wir de
 ## Usability Testing 
 Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben wir ein ausführliches Konzept für Usability-Tests erstellt. Wir haben ein Prototypen entwickelt und diesen von Nutzern testen lassen, um deren Reaktionen und Rückmeldungen zu beobachten und zu analysieren. Während der Testphase haben wir aufmerksam die Interaktionen und Verhaltensweisen der Probanden beobachtet und diese Daten genutzt, um Gymski zu verbessern und weiterzuentwickeln. Durch diesen iterativen Prozess haben wir sichergestellt, dass Gymski den Anforderungen und Wünschen der Nutzer entspricht und eine hohe Usability aufweist    
 
-   [Usability Testing](https://github.com/orgs/ID-Start-Winter22/projects/15/views/1)
+   [Usability Testing](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/42)
 
    - Erstellung des Skripts für Usability/Concept Testing auf Miro
 
@@ -35,32 +35,32 @@ Um den Code für Leser noch besser verständlich zu machen, haben wir ihn übera
 ## Modifizierung des Front-Ends
 Um das Aussehen unserer Bot-Oberfläche zu verbessern, haben wir den Static Ordner aus dem Repository von Michael Eggers heruntergeladen. Dies war notwendig, um unsere Webseite anzupassen und den Style zu ändern. Anschließend haben wir die HTML- und CSS-Dateien bearbeitet, um eine benutzerdefinierte Website zu erstellen. Um die Webseite den Bedürfnissen der Nutzer anzupassen, haben wir weitere Änderungen und Erweiterungen durchgeführt, um sicherzustellen, dass die Webseite leicht zu navigieren und benutzerfreundlich ist, damit die Nutzer eine positive Erfahrung haben, wenn sie unsere Seite besuchen.
 
-   [Modifiy the webpage (Font End) – basic landing page](https://github.com/orgs/ID-Start-Winter22/projects/15)
+   [Modifiy the webpage (Font End) – basic landing page](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/30)
 
-   [Finish Front End](https://github.com/orgs/ID-Start-Winter22/projects/15)
+   [Finish Front End](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/39)
 
    - Das Frontend wurde modifiziert und ist bereit
 
 ## Workout Schedule
 Mit dem "Workout Schedule Issue" möchten wir unseren Nutzern einen individuellen Trainingsplan anbieten, der direkt im Chat abgerufen werden kann. Dazu haben wir eingebettete Videos bereitgestellt, damit Nutzer dem Workout direkt im Chat folgen können, ohne auf eine externe Seite wechseln zu müssen. Der Trainingsplan wurde für beide Geschlechter angepasst und enthält separate Workout Schedules für Männer und Frauen. 
 
-   [Workout Schedule ](https://github.com/orgs/ID-Start-Winter22/projects/15)
+   [Workout Schedule ](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/2)
 
-   [Embed Youtube videos (weekly workout plan)](https://github.com/orgs/ID-Start-Winter22/projects/15)
+   [Embed Youtube videos (weekly workout plan)](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/29)
 
    - Der Intent für den Trainingsplan wurde erstellt und liegt bereit
 
 ## Erweiterung der Rezepte
 Um unseren Nutzern eine große Auswahl und Vielfalt an Rezepten zu bieten, haben wir uns bemüht, neue und interessante Rezepte zu sammeln und in unsere Plattform Gymski zu implementieren. Wir wissen, wie wichtig es ist, dass jeder Nutzer auf seine individuellen Bedürfnisse und Vorlieben eingehen kann, und möchten daher sicherstellen, dass für jeden Geschmack etwas Leckeres dabei ist. Um unseren Nutzern noch mehr Abwechslung und Inspiration zu bieten, haben wir auch die Funktion "Rezeptvorschläge" erweitert. So können unsere Nutzer noch mehr Variationen in ihren Alltag bringen und neue, leckere Gerichte ausprobieren.
 
-   [Rezeptideen sammeln und erweitern](https://github.com/orgs/ID-Start-Winter22/projects/15)
+   [Rezeptideen sammeln und erweitern](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/10)
 
    - Rezepte wurden gesammelt, erweitert und liegen bereit
 
 ## Kalorienrechner
 Durch das anbieten unseres Kalorienrechners, der den Nutzern ihren täglichen Kalorienbedarf genau berechnet, können wir dem User bei der Erreichung ihrer Fitness- und Gesundheitsziele unterstützen. Der Kalorienrechner nimmt dabei verschiedene Faktoren wie Alter, Geschlecht, Größe, Gewicht und Aktivitätslevel der Nutzer in Betracht und gibt ihnen eine genaue Empfehlung, wie viele Kalorien sie pro Tag zu sich nehmen sollten. Durch den Einsatz dieser Funktion wird Nutzern das lästige Berechnen und Umrechnen von Kalorien erspart und sie haben eine einfache Möglichkeit, ihren Kalorienbedarf zu überwachen und zu steuern.
 
-   [Kalorienbedarf Rechner](https://github.com/orgs/ID-Start-Winter22/projects/15)
+   [Kalorienbedarf Rechner](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/25)
 
    - Intent des Kalorienrechners wurde erstellt 
 
@@ -70,6 +70,6 @@ Durch das anbieten unseres Kalorienrechners, der den Nutzern ihren täglichen Ka
 ## Ideen für Übungen sammeln
 Um den Nutzern eine breite Palette von Übungen zur Verfügung zu stellen, die von Krafttraining bis hin zu Cardio und Calisthenics reichen, haben wir eine Sammlung von Übungen zusammengestellt. Auf Wunsch des Nutzers liefert der Bot Übungen, die speziell für das zu trainierende Körperteil geeignet sind, um die Gymski Nutzung zu erleichtern und die Handhabung zu vereinfachen. Dadurch können die Nutzer ihr Training individuell gestalten und sich gezielt auf die Bereiche konzentrieren, an denen sie arbeiten möchten.
 
-   [Ideen für Übungen sammeln](https://github.com/orgs/ID-Start-Winter22/projects/15)
+   [Ideen für Übungen sammeln](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/11)
 
    - Übungen wurden gesammelt und liegen bereit 
