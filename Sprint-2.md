@@ -42,15 +42,6 @@ Um den Code für Leser noch besser verständlich zu machen, haben wir ihn übera
    [Rewrite Code](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/40)
    - Der Code wurde umgeschrieben und liegt bereit
 
-## Workout Schedule
-Mit dem "Workout Schedule Issue" möchten wir unseren Nutzern einen individuellen Trainingsplan anbieten, der direkt im Chat abgerufen werden kann. Dazu haben wir eingebettete Videos bereitgestellt, damit Nutzer dem Workout direkt im Chat folgen können, ohne auf eine externe Seite wechseln zu müssen. Der Trainingsplan wurde für beide Geschlechter angepasst und enthält separate Workout Schedules für Männer und Frauen. 
-
-   [Workout Schedule ](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/2)
-
-   [Embed Youtube videos (weekly workout plan)](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/29)
-
-   - Der Intent für den Trainingsplan wurde erstellt und liegt bereit
-
 ## Erweiterung der Rezepte
 Um unseren Nutzern eine große Auswahl und Vielfalt an Rezepten zu bieten, haben wir uns bemüht, neue und interessante Rezepte zu sammeln und in unsere Plattform Gymski zu implementieren. Wir wissen, wie wichtig es ist, dass jeder Nutzer auf seine individuellen Bedürfnisse und Vorlieben eingehen kann, und möchten daher sicherstellen, dass für jeden Geschmack etwas Leckeres dabei ist. Um unseren Nutzern noch mehr Abwechslung und Inspiration zu bieten, haben wir auch die Funktion "Rezeptvorschläge" erweitert. So können unsere Nutzer noch mehr Variationen in ihren Alltag bringen und neue, leckere Gerichte ausprobieren.
 
@@ -64,6 +55,15 @@ Durch das anbieten unseres Kalorienrechners, der den Nutzern ihren täglichen Ka
    [Kalorienbedarf Rechner](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/25)
 
    - Intent des Kalorienrechners wurde erstellt 
+
+## Workout Schedule
+Mit dem "Workout Schedule Issue" möchten wir unseren Nutzern einen individuellen Trainingsplan anbieten, der direkt im Chat abgerufen werden kann. Dazu haben wir eingebettete Videos bereitgestellt, damit Nutzer dem Workout direkt im Chat folgen können, ohne auf eine externe Seite wechseln zu müssen. Der Trainingsplan wurde für beide Geschlechter angepasst und enthält separate Workout Schedules für Männer und Frauen. 
+
+   [Workout Schedule ](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/2)
+
+   [Embed Youtube videos (weekly workout plan)](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/29)
+
+   - Der Intent für den Trainingsplan wurde erstellt und liegt bereit
 
 ## Ideen für Übungen sammeln
 Um den Nutzern eine breite Palette von Übungen zur Verfügung zu stellen, die von Krafttraining bis hin zu Cardio und Calisthenics reichen, haben wir eine Sammlung von Übungen zusammengestellt. Auf Wunsch des Nutzers liefert der Bot Übungen, die speziell für das zu trainierende Körperteil geeignet sind, um die Gymski Nutzung zu erleichtern und die Handhabung zu vereinfachen. Dadurch können die Nutzer ihr Training individuell gestalten und sich gezielt auf die Bereiche konzentrieren, an denen sie arbeiten möchten.
