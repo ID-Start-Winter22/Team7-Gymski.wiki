@@ -10,7 +10,9 @@ Um unseren Nutzern das bestmögliche Erlebnis mit Gymski zu bieten, haben wir ei
 
 # Design Issues
 ## Design Iteration
-In Sprint 1 haben wir das Design von den Icons, dem Bot Namen, dem Charakter und der Tone-of-voice (Look&Feel) iteriert und weiterentwickelt. Aufgrund der Bewertung aus diesem Sprint sehen wir keine Notwendigkeit, weitere Änderungen am Design vorzunehmen. Wir sind der Meinung, dass das aktuelle Design gut funktioniert und es keine Anpassungen benötigt. 
+In Sprint 1 haben wir das Design von den Items (Look&Feel): Icons, dem Bot Namen, dem Charakter und der Tone-of-voice iteriert und weiterentwickelt. Aufgrund der Bewertung aus diesem Sprint sehen wir keine Notwendigkeit, weitere Änderungen am Design vorzunehmen. Wir sind der Meinung, dass das aktuelle Design gut funktioniert und es keine Anpassungen benötigt. 
+
+- Design Iteration wurde in Sprint 1 weiterentwickelt und liegt unter Ideation and Sprint 1 bereit
  
 ## Usability Testing 
 Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben wir ein ausführliches Konzept für Usability-Tests erstellt. Wir haben ein Prototypen entwickelt und diesen von Nutzern testen lassen, um deren Reaktionen und Rückmeldungen zu beobachten und zu analysieren. Während der Testphase haben wir aufmerksam die Interaktionen und Verhaltensweisen der Probanden beobachtet und diese Daten genutzt, um Gymski zu verbessern und weiterzuentwickeln. Durch diesen iterativen Prozess haben wir sichergestellt, dass Gymski den Anforderungen und Wünschen der Nutzer entspricht und eine hohe Usability aufweist    
