@@ -92,7 +92,7 @@ Dieses Issue soll dem User dabei helfen, sich zurecht zu finden und nicht verlor
 ![grafik](https://user-images.githubusercontent.com/115548089/208020530-11916de3-fdf9-491d-b38a-47f7378aeacc.png)
 
 ## Workout Schedule
-Das "Workout Schedule Issue" dient dazu, dem User einen vorgefertigten Trainingsplan zu erstellen, wobei er mit Hilfe der eingebetteten Videos dem Workout direkt im Chat folgen kann, ohne dabei auf die Youtube Seite gehen zu müssen.
+Das "Workout Schedule Issue" dient dazu, dem User einen vorgefertigten Trainingsplan zu erstellen, wobei er mit Hilfe der eingebetteten Videos dem Workout direkt im Chat folgen kann, ohne dabei auf die YouTube Seite gehen zu müssen.
 
 [Workout Schedule ](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/2)
 - Der Intent für den Trainingsplan wurde erstellt 
@@ -117,10 +117,10 @@ css-snippet
 
 ## Gym Playlist Feature
 
+Nach einer Änderung des Frontends durch die Implementierung des Static Ordners mit CSS- und Javascript-Dateien war es nun möglich, Videos von YouTube in eine Bot-Nachricht einzubetten. Dies geschieht durch das Schreiben einer zusätzlichen Codezeile mit dem Keyword "attachment" und einem YouTube-Link. (Tipp: zuerst war das Video nicht sichtbar und erst nach Hinzufügen des Keyword "embed" im YouTube-Link gab der Bot erfolgreich die gewünschte Nachricht aus.
+
 [Gym Playlist - Spotify API or YouTube Playlist](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/28)
 - Das Frontend für die Playlist wurde erstellt 
-
-Nach einer Änderung des Frontends durch die Implementierung des Static Ordners mit CSS- und Javascript-Dateien war es nun möglich, Videos von YouTube in eine Bot-Nachricht einzubetten. Dies geschieht durch das Schreiben einer zusätzlichen Codezeile mit dem Keyword "attachment" und einem YouTube-Link. (Tipp: zuerst war das Video nicht sichtbar und erst nach Hinzufügen des Keyword "embed" im YouTube-Link gab der Bot erfolgreich die gewünschte Nachricht aus.
 
 <img width="1024" alt="Screenshot 2022-12-15 at 18 23 33" src="https://user-images.githubusercontent.com/96564527/207926840-a9f725f5-215b-4832-a860-0af0d6caf783.png">
 
