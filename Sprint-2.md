@@ -24,6 +24,13 @@ Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben 
 
 # Development Issues
 ## Backend
+
+## Code umschreiben
+Um den Code für Leser noch besser verständlich zu machen, haben wir ihn überarbeitet und umgeschrieben. Wir haben darauf geachtet, dass der Code gut strukturiert ist und dass Variablen und Funktionen sinnvolle Namen haben. Dadurch wird es für Leser einfacher, den Code zu verstehen und nachzuvollziehen, wie er funktioniert. Es ist auch wichtig, den Code regelmäßig zu überprüfen und zu optimieren, um sicherzustellen, dass er fehlerfrei und effizient ausgeführt wird. Durch einen gut strukturierten und leicht verständlichen Code wird es zudem einfacher, Fehler zu identifizieren und zu beheben, falls dies notwendig ist.
+
+   [Rewrite Code](https://github.com/orgs/ID-Start-Winter22/projects/15)
+   - Code wurde umgeschrieben und liegt bereit
+
 ## Workout Schedule
 Mit dem "Workout Schedule Issue" möchten wir unseren Nutzern einen individuellen Trainingsplan anbieten, der direkt im Chat abgerufen werden kann. Dazu haben wir eingebettete Videos bereitgestellt, damit Nutzer dem Workout direkt im Chat folgen können, ohne auf eine externe Seite wechseln zu müssen. Der Trainingsplan wurde für beide Geschlechter angepasst und enthält separate Workout Schedules für Männer und Frauen. 
 
@@ -32,12 +39,6 @@ Mit dem "Workout Schedule Issue" möchten wir unseren Nutzern einen individuelle
    [Embed Youtube videos (weekly workout plan)](https://github.com/orgs/ID-Start-Winter22/projects/15)
 
 - Der Intent für den Trainingsplan wurde erstellt und liegt bereit
-
-## Code umschreiben
-Um den Code für Leser noch besser verständlich zu machen, haben wir ihn überarbeitet und umgeschrieben. Wir haben darauf geachtet, dass der Code gut strukturiert ist und dass Variablen und Funktionen sinnvolle Namen haben. Dadurch wird es für Leser einfacher, den Code zu verstehen und nachzuvollziehen, wie er funktioniert. Es ist auch wichtig, den Code regelmäßig zu überprüfen und zu optimieren, um sicherzustellen, dass er fehlerfrei und effizient ausgeführt wird. Durch einen gut strukturierten und leicht verständlichen Code wird es zudem einfacher, Fehler zu identifizieren und zu beheben, falls dies notwendig ist.
-
-   [Rewrite Code](https://github.com/orgs/ID-Start-Winter22/projects/15)
-   - Code wurde umgeschrieben und liegt bereit
 
 ## Erweiterung der Rezepte
 Um unseren Nutzern eine große Auswahl und Vielfalt an Rezepten zu bieten, haben wir uns bemüht, neue und interessante Rezepte zu sammeln und in unsere Plattform Gymski zu implementieren. Wir wissen, wie wichtig es ist, dass jeder Nutzer auf seine individuellen Bedürfnisse und Vorlieben eingehen kann, und möchten daher sicherstellen, dass für jeden Geschmack etwas Leckeres dabei ist. Um unseren Nutzern noch mehr Abwechslung und Inspiration zu bieten, haben wir auch die Funktion "Rezeptvorschläge" erweitert. So können unsere Nutzer noch mehr Variationen in ihren Alltag bringen und neue, leckere Gerichte ausprobieren.
