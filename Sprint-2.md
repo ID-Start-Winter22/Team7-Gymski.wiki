@@ -24,6 +24,9 @@ Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben 
 ## Backend
    [Embed Youtube videos (weekly workout plan)](https://github.com/orgs/ID-Start-Winter22/projects/15)
 
+## Code umschreiben
+Um den Code für Leser noch besser verständlich zu machen, haben wir ihn überarbeitet und umgeschrieben. Wir haben darauf geachtet, dass der Code gut strukturiert ist und dass Variablen und Funktionen sinnvolle Namen haben. Dadurch wird es für Leser einfacher, den Code zu verstehen und nachzuvollziehen, wie er funktioniert. Es ist auch wichtig, den Code regelmäßig zu überprüfen und zu optimieren, um sicherzustellen, dass er fehlerfrei und effizient ausgeführt wird. Durch einen gut strukturierten und leicht verständlichen Code wird es zudem einfacher, Fehler zu identifizieren und zu beheben, falls dies notwendig ist.
+
    [Rewrite Code](https://github.com/orgs/ID-Start-Winter22/projects/15)
 
 ## Rezepte
