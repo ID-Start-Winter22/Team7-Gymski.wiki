@@ -39,6 +39,8 @@ Um das Aussehen unserer Bot-Oberfläche zu verbessern, haben wir den Static Ordn
 
    [Finish Front End](https://github.com/orgs/ID-Start-Winter22/projects/15)
 
+   - Das Frontend wurde modifiziert und ist bereit
+
 ## Workout Schedule
 Mit dem "Workout Schedule Issue" möchten wir unseren Nutzern einen individuellen Trainingsplan anbieten, der direkt im Chat abgerufen werden kann. Dazu haben wir eingebettete Videos bereitgestellt, damit Nutzer dem Workout direkt im Chat folgen können, ohne auf eine externe Seite wechseln zu müssen. Der Trainingsplan wurde für beide Geschlechter angepasst und enthält separate Workout Schedules für Männer und Frauen. 
 
