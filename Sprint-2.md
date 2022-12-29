@@ -20,6 +20,9 @@ Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben 
 
 # Development Issues
 ## Backend
+## Workout Schedule
+
+   [Workout Schedule ](https://github.com/orgs/ID-Start-Winter22/projects/15)
    [Embed Youtube videos (weekly workout plan)](https://github.com/orgs/ID-Start-Winter22/projects/15)
 
 ## Code umschreiben
