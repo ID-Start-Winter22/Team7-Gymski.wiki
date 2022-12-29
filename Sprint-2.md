@@ -1,17 +1,17 @@
 ![Banner_Sprint_2](https://user-images.githubusercontent.com/116879060/208989512-8dc9552b-e797-4736-b51c-f797507061f9.svg)
 # Dokumentation
-- Die schriftliche Dokumentation aller Designergebnisse liegt als Pdf bereit
+   - Die schriftliche Dokumentation aller Designergebnisse liegt als Pdf bereit
 ## Präsentation
-- Die Präsentation wurde erstellt und umfasst die Dokumente aller Arbeiten inklusive den Erweiterungen für Sprint 2 
+   - Die Präsentation wurde erstellt und umfasst die Dokumente aller Arbeiten inklusive den Erweiterungen für Sprint 2 
 ## Pitch Video 
 Um dem User das bestmögliche Erlebnis mit Gymski zu bieten, hat das Team ein Pitch Video erstellte, das die Interaktion zwischen dem User und Herbert demonstriert. Das Video veranschaulicht die Funktionen des Chatbots und wie der Chatbot im Alltag genutzt werden kann.  
-- Das geschnittene Pitch Video wurde gedreht und liegt bereit 
+   - Das geschnittene Pitch Video wurde gedreht und liegt bereit 
 ## Reflektion
 # Design Issues
 ## Dialog
 Um unseren Nutzern das bestmögliche Erlebnis mit Gymski zu bieten, haben wir den Dialog um zahlreiche Funktionen erweitert und ihn so gestaltet, dass sich Nutzer in einer natürlichen Umgebung mit Herbert unterhalten können. Dafür haben wir in Sprint 1 ein Konzept erstellt, das eine realistische Konversation zwischen Nutzern und Herbert darstellt. Wir haben die Dialoge entsprechend diesem Konzept erweitert, um Nutzern ein möglichst angenehmes und realistisches Erlebnis zu bieten. Die Dialoge zeigen auch, wie die User die verschiedenen Funktionen von Gymski in vollem Umfang nutzen können.
 
-- Dialog aus Sprint 1 wurden überarbeitet und ist bereit
+   - Dialog aus Sprint 1 wurden überarbeitet und ist bereit
  
 ## Usability Testing 
 Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben wir ein ausführliches Konzept für Usability-Tests erstellt. Wir haben ein Prototypen entwickelt und diesen von Nutzern testen lassen, um deren Reaktionen und Rückmeldungen zu beobachten und zu analysieren. Während der Testphase haben wir aufmerksam die Interaktionen und Verhaltensweisen der Probanden beobachtet und diese Daten genutzt, um Gymski zu verbessern und weiterzuentwickeln. Durch diesen iterativen Prozess haben wir sichergestellt, dass Gymski den Anforderungen und Wünschen der Nutzer entspricht und eine hohe Usability aufweist    
@@ -20,7 +20,7 @@ Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben 
 
    - Erstellung des Skripts für Usability/Concept Testing auf Miro
 
-   https://miro.com/app/board/uXjVP-pEp8g=/
+      https://miro.com/app/board/uXjVP-pEp8g=/
 
 # Development Issues
 ## Backend
