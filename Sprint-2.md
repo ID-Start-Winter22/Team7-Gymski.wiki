@@ -24,15 +24,7 @@ Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben 
       https://miro.com/app/board/uXjVP-pEp8g=/
 
 # Development Issues
-## Backend
-
-## Code umschreiben
-Um den Code für Leser noch besser verständlich zu machen, haben wir ihn überarbeitet und umgeschrieben. Wir haben darauf geachtet, dass der Code gut strukturiert ist und dass Variablen und Funktionen sinnvolle Namen haben. Dadurch wird es für Leser einfacher, den Code zu verstehen und nachzuvollziehen, wie er funktioniert. Es ist auch wichtig, den Code regelmäßig zu überprüfen und zu optimieren, um sicherzustellen, dass er fehlerfrei und effizient ausgeführt wird. Durch einen gut strukturierten und leicht verständlichen Code wird es zudem einfacher, Fehler zu identifizieren und zu beheben, falls dies notwendig ist.
-
-   [Rewrite Code](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/40)
-   - Der Code wurde umgeschrieben und liegt bereit
-
-## Modifizierung des Front-Ends
+## Modifizierung des Front-Ends Digitales Zuhause (Creative Vision)
 Um das Aussehen unserer Bot-Oberfläche zu verbessern, haben wir den Static Ordner aus dem Repository von Michael Eggers heruntergeladen. Dies war notwendig, um unsere Webseite anzupassen und den Style zu ändern. Anschließend haben wir die HTML- und CSS-Dateien bearbeitet, um eine benutzerdefinierte Website zu erstellen. Um die Webseite den Bedürfnissen der Nutzer anzupassen, haben wir weitere Änderungen und Erweiterungen durchgeführt, um sicherzustellen, dass die Webseite leicht zu navigieren und benutzerfreundlich ist, damit die Nutzer eine positive Erfahrung haben, wenn sie unsere Seite besuchen.
 
    [Modifiy the webpage (Font End) – basic landing page](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/30)
@@ -40,6 +32,13 @@ Um das Aussehen unserer Bot-Oberfläche zu verbessern, haben wir den Static Ordn
    [Finish Front End](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/39)
 
    - Das Frontend wurde modifiziert und ist bereit
+## Backend
+
+## Code umschreiben
+Um den Code für Leser noch besser verständlich zu machen, haben wir ihn überarbeitet und umgeschrieben. Wir haben darauf geachtet, dass der Code gut strukturiert ist und dass Variablen und Funktionen sinnvolle Namen haben. Dadurch wird es für Leser einfacher, den Code zu verstehen und nachzuvollziehen, wie er funktioniert. Es ist auch wichtig, den Code regelmäßig zu überprüfen und zu optimieren, um sicherzustellen, dass er fehlerfrei und effizient ausgeführt wird. Durch einen gut strukturierten und leicht verständlichen Code wird es zudem einfacher, Fehler zu identifizieren und zu beheben, falls dies notwendig ist.
+
+   [Rewrite Code](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/40)
+   - Der Code wurde umgeschrieben und liegt bereit
 
 ## Workout Schedule
 Mit dem "Workout Schedule Issue" möchten wir unseren Nutzern einen individuellen Trainingsplan anbieten, der direkt im Chat abgerufen werden kann. Dazu haben wir eingebettete Videos bereitgestellt, damit Nutzer dem Workout direkt im Chat folgen können, ohne auf eine externe Seite wechseln zu müssen. Der Trainingsplan wurde für beide Geschlechter angepasst und enthält separate Workout Schedules für Männer und Frauen. 
