@@ -32,6 +32,9 @@ Um den Code für Leser noch besser verständlich zu machen, haben wir ihn übera
    [Rewrite Code](https://github.com/orgs/ID-Start-Winter22/projects/15)
    - Code wurde umgeschrieben und liegt bereit
 
+## Modifizierung des Front-Ends
+Um das Aussehen unserer Bot-Oberfläche zu verbessern, haben wir den Static Ordner aus dem Repository von Michael Eggers heruntergeladen. Dies war notwendig, um unsere Webseite anzupassen und den Style zu ändern. Anschließend haben wir die HTML- und CSS-Dateien bearbeitet, um eine benutzerdefinierte Website zu erstellen. Um die Webseite den Bedürfnissen der Nutzer anzupassen, haben wir weitere Änderungen und Erweiterungen durchgeführt, um sicherzustellen, dass die Webseite leicht zu navigieren und benutzerfreundlich ist, damit die Nutzer eine positive Erfahrung haben, wenn sie unsere Seite besuchen.
+
 ## Workout Schedule
 Mit dem "Workout Schedule Issue" möchten wir unseren Nutzern einen individuellen Trainingsplan anbieten, der direkt im Chat abgerufen werden kann. Dazu haben wir eingebettete Videos bereitgestellt, damit Nutzer dem Workout direkt im Chat folgen können, ohne auf eine externe Seite wechseln zu müssen. Der Trainingsplan wurde für beide Geschlechter angepasst und enthält separate Workout Schedules für Männer und Frauen. 
 
