@@ -65,7 +65,7 @@ Durch das anbieten unseres Kalorienrechners, der den Nutzern ihren täglichen Ka
    - Intent des Kalorienrechners wurde erstellt 
 
 ## Hiit Challenges
-   [Hiit Challenges](https://github.com/orgs/ID-Start-Winter22/projects/15)
+   [Hiit Challenges](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/12)
 
 ## Ideen für Übungen sammeln
 Um den Nutzern eine breite Palette von Übungen zur Verfügung zu stellen, die von Krafttraining bis hin zu Cardio und Calisthenics reichen, haben wir eine Sammlung von Übungen zusammengestellt. Auf Wunsch des Nutzers liefert der Bot Übungen, die speziell für das zu trainierende Körperteil geeignet sind, um die Gymski Nutzung zu erleichtern und die Handhabung zu vereinfachen. Dadurch können die Nutzer ihr Training individuell gestalten und sich gezielt auf die Bereiche konzentrieren, an denen sie arbeiten möchten.
