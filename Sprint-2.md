@@ -21,6 +21,8 @@ Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben 
 ## Reflektion und Ergebnisse (Chatbot Testing)
 Das Reflektieren des Chatbot-Testings ermöglicht es uns, die Bedürfnisse unserer Nutzer genauer zu verstehen und die Ergebnisse unserer Tests in konkrete Kategorien einzuordnen. Auf diese Weise können wir die Performance und Nutzerfreundlichkeit von Gymski kontinuierlich verbessern und sicherstellen, dass er den Bedürfnissen der User entspricht. Durch das systematische Überprüfen und Analysieren unserer Tests können wir auch feststellen, wo es möglicherweise Schwachstellen gibt und gezielt daran arbeiten, diese zu verbessern. Insgesamt trägt das Reflektieren des Chatbot-Testings dazu bei, unseren Nutzern eine möglichst intuitive und zufriedenstellende Erfahrung zu bieten.
 
+   - Die Reflektion ist erstellt worden und liegt bereit
+
 ## Dialog
 Um unseren Nutzern das bestmögliche Erlebnis mit Gymski zu bieten, haben wir den Dialog um zahlreiche Funktionen erweitert und ihn so gestaltet, dass sich Nutzer in einer natürlichen Umgebung mit Herbert unterhalten können. Dafür haben wir in Sprint 1 ein Konzept erstellt, das eine realistische Konversation zwischen Nutzern und Herbert darstellt. Wir haben die Dialoge entsprechend diesem Konzept erweitert, um Nutzern ein möglichst angenehmes und realistisches Erlebnis zu bieten. Die Dialoge zeigen auch, wie die User die verschiedenen Funktionen von Gymski in vollem Umfang nutzen können.
 
