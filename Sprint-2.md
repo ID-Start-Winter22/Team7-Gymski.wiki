@@ -24,7 +24,7 @@ Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben 
       https://miro.com/app/board/uXjVP-pEp8g=/
 
 # Development Issues
-## Modifizierung des Front-Ends Digitales Zuhause (Creative Vision)
+## Digitales Zuhause (Creative Vision) und Modifizierung des Front-Ends 
 Um das Aussehen unserer Bot-Oberfläche zu verbessern, haben wir den Static Ordner aus dem Repository von Michael Eggers heruntergeladen. Dies war notwendig, um unsere Webseite anzupassen und den Style zu ändern. Anschließend haben wir die HTML- und CSS-Dateien bearbeitet, um eine benutzerdefinierte Website zu erstellen. Um die Webseite den Bedürfnissen der Nutzer anzupassen, haben wir weitere Änderungen und Erweiterungen durchgeführt, um sicherzustellen, dass die Webseite leicht zu navigieren und benutzerfreundlich ist, damit die Nutzer eine positive Erfahrung haben, wenn sie unsere Seite besuchen.
 
    [Modifiy the webpage (Font End) – basic landing page](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/30)
