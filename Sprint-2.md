@@ -10,15 +10,13 @@ Um dem User das bestmögliche Erlebnis mit Gymski zu bieten, hat das Team ein Pi
 # Design Issues
 ## Dialog
 ## Usability Testing 
-Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben wir ein Konzept für Usability-Tests erstellt. Während der Prototyp- und Testphase beobachteten wir unsere Probanden und analysierten ihre Reaktionen und Rückmeldungen. Basierend auf diesen Erkenntnissen haben wir Gymski verbessert und weiterentwickelt.    
+Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben wir ein ausführliches Konzept für Usability-Tests erstellt. Wir haben ein Prototypen entwickelt und diesen von Nutzern testen lassen, um deren Reaktionen und Rückmeldungen zu beobachten und zu analysieren. Während der Testphase haben wir aufmerksam die Interaktionen und Verhaltensweisen der Probanden beobachtet und diese Daten genutzt, um Gymski zu verbessern und weiterzuentwickeln. Durch diesen iterativen Prozess haben wir sichergestellt, dass Gymski den Anforderungen und Wünschen der Nutzer entspricht und eine hohe Usability aufweist    
 
 [Usability Testing](https://github.com/orgs/ID-Start-Winter22/projects/15/views/1)
 
 - Erstellung des Skripts für Usability/Concept Testing auf Miro
 
    https://miro.com/app/board/uXjVP-pEp8g=/
-
-
 
 # Development Issues
 ## Backend
