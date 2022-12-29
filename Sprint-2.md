@@ -26,4 +26,4 @@ Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben 
 
    [Rewrite Code](https://github.com/orgs/ID-Start-Winter22/projects/15)
 
-   [Rezeptideen erweitern](https://github.com/orgs/ID-Start-Winter22/projects/15)
+   [Rezeptideen sammeln und erweitern](https://github.com/orgs/ID-Start-Winter22/projects/15)
