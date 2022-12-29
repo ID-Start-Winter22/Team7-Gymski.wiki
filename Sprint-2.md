@@ -10,6 +10,8 @@ Um dem User das bestmögliche Erlebnis mit Gymski zu bieten, hat das Team ein Pi
 # Design Issues
 ## Dialog
 Um unseren Nutzern das bestmögliche Erlebnis mit Gymski zu bieten, haben wir den Dialog um zahlreiche Funktionen erweitert und ihn so gestaltet, dass sich Nutzer in einer natürlichen Umgebung mit Herbert unterhalten können. Dafür haben wir in Sprint 1 ein Konzept erstellt, das eine realistische Konversation zwischen Nutzern und Herbert darstellt. Wir haben die Dialoge entsprechend diesem Konzept erweitert, um Nutzern ein möglichst angenehmes und realistisches Erlebnis zu bieten. Die Dialoge zeigen auch, wie die User die verschiedenen Funktionen von Gymski in vollem Umfang nutzen können.
+
+- Dialog aus Sprint 1 wurden überarbeitet und ist bereit
  
 ## Usability Testing 
 Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben wir ein ausführliches Konzept für Usability-Tests erstellt. Wir haben ein Prototypen entwickelt und diesen von Nutzern testen lassen, um deren Reaktionen und Rückmeldungen zu beobachten und zu analysieren. Während der Testphase haben wir aufmerksam die Interaktionen und Verhaltensweisen der Probanden beobachtet und diese Daten genutzt, um Gymski zu verbessern und weiterzuentwickeln. Durch diesen iterativen Prozess haben wir sichergestellt, dass Gymski den Anforderungen und Wünschen der Nutzer entspricht und eine hohe Usability aufweist    
