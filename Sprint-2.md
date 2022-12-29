@@ -33,6 +33,10 @@ Das Reflektieren des Chatbot-Testings ermöglicht es uns, die Bedürfnisse unser
 ## Dialog
 Um unseren Nutzern das bestmögliche Erlebnis mit Gymski zu bieten, haben wir den Dialog um zahlreiche Funktionen erweitert und ihn so gestaltet, dass sich Nutzer in einer natürlichen Umgebung mit Herbert unterhalten können. Dafür haben wir in Sprint 1 ein Konzept erstellt, das eine realistische Konversation zwischen Nutzern und Herbert darstellt. Wir haben die Dialoge entsprechend diesem Konzept erweitert, um Nutzern ein möglichst angenehmes und realistisches Erlebnis zu bieten. Die Dialoge zeigen auch, wie die User die verschiedenen Funktionen von Gymski in vollem Umfang nutzen können.
 
+   [Dialog Examples](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/38)
+
+   [Grobe Struktur der Konversationen](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/20)
+
    - Dialog aus Sprint 1 wurden überarbeitet und ist bereit
  
 # Development Issues
