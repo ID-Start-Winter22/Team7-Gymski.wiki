@@ -63,3 +63,9 @@ Durch das anbieten unseres Kalorienrechners, der den Nutzern ihren täglichen Ka
    [Kalorienbedarf Rechner](https://github.com/orgs/ID-Start-Winter22/projects/15)
 
    - Intent des Kalorienrechners wurde erstellt 
+
+## Hiit Challenges
+   [Hiit Challenges](https://github.com/orgs/ID-Start-Winter22/projects/15)
+
+## Ideen für Übungen sammeln
+   [Ideen für Übungen sammeln](https://github.com/orgs/ID-Start-Winter22/projects/15)
