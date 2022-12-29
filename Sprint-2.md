@@ -64,15 +64,16 @@ Durch das anbieten unseres Kalorienrechners, der den Nutzern ihren täglichen Ka
 
    - Intent des Kalorienrechners wurde erstellt 
 
-## Hiit Challenges
-Um unseren Nutzern ein abwechslungsreiches und herausforderndes Training zu bieten, haben wir Hiit-Challenges entwickelt. Diese bestehen aus speziell ausgewählten Übungen, die ihren Fokus darauf legen, die körperliche Leistungsfähigkeit der User zu verbessern und ihnen die Möglichkeit geben, sich selbst herauszufordern und ihre persönlichen Fitnessziele zu erreichen. Durch individuelle Herausforderungen werden die Gymski Nutzer motiviert, ihr Bestes zu geben und ihre körperliche Fitness stetig zu verbessern.
-
-   [Hiit Challenges](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/12)
-   - Intent der Hiit Challenges wurde erstellt und ist bereit
-
 ## Ideen für Übungen sammeln
 Um den Nutzern eine breite Palette von Übungen zur Verfügung zu stellen, die von Krafttraining bis hin zu Cardio und Calisthenics reichen, haben wir eine Sammlung von Übungen zusammengestellt. Auf Wunsch des Nutzers liefert der Bot Übungen, die speziell für das zu trainierende Körperteil geeignet sind, um die Gymski Nutzung zu erleichtern und die Handhabung zu vereinfachen. Dadurch können die Nutzer ihr Training individuell gestalten und sich gezielt auf die Bereiche konzentrieren, an denen sie arbeiten möchten.
 
    [Ideen für Übungen sammeln](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/11)
 
    - Übungen wurden gesammelt und liegen bereit 
+
+## Hiit Challenges
+Um unseren Nutzern ein abwechslungsreiches und herausforderndes Training zu bieten, haben wir Hiit-Challenges entwickelt. Diese bestehen aus speziell ausgewählten Übungen, die ihren Fokus darauf legen, die körperliche Leistungsfähigkeit der User zu verbessern und ihnen die Möglichkeit geben, sich selbst herauszufordern und ihre persönlichen Fitnessziele zu erreichen. Durch individuelle Herausforderungen werden die Gymski Nutzer motiviert, ihr Bestes zu geben und ihre körperliche Fitness stetig zu verbessern.
+
+   [Hiit Challenges](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/12)
+
+   - Intent der Hiit Challenges wurde erstellt und ist bereit
