@@ -4,7 +4,8 @@
 ## Präsentation
    - Die Präsentation wurde erstellt und umfasst die Dokumente aller Arbeiten inklusive den Erweiterungen für Sprint 2 
 ## Pitch Video 
-Um dem User das bestmögliche Erlebnis mit Gymski zu bieten, hat das Team ein Pitch Video erstellte, das die Interaktion zwischen dem User und Herbert demonstriert. Das Video veranschaulicht die Funktionen des Chatbots und wie der Chatbot im Alltag genutzt werden kann.  
+Um unseren Nutzern das bestmögliche Erlebnis mit Gymski zu bieten, haben wir ein Pitch Video erstellt, das die Interaktion zwischen Nutzern und Herbert demonstriert. In diesem Video werden die verschiedenen Funktionen von Gymski vorgestellt und gezeigt, wie er im Alltag einsetzt werden kann. Das Video veranschaulicht, wie Gymski funktioniert und wie Nutzer von all seinen Funktionen profitieren können. 
+
    - Das geschnittene Pitch Video wurde gedreht und liegt bereit 
 ## Reflektion
 # Design Issues
