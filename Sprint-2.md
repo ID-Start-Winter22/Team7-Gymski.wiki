@@ -30,7 +30,7 @@ Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben 
 Um den Code für Leser noch besser verständlich zu machen, haben wir ihn überarbeitet und umgeschrieben. Wir haben darauf geachtet, dass der Code gut strukturiert ist und dass Variablen und Funktionen sinnvolle Namen haben. Dadurch wird es für Leser einfacher, den Code zu verstehen und nachzuvollziehen, wie er funktioniert. Es ist auch wichtig, den Code regelmäßig zu überprüfen und zu optimieren, um sicherzustellen, dass er fehlerfrei und effizient ausgeführt wird. Durch einen gut strukturierten und leicht verständlichen Code wird es zudem einfacher, Fehler zu identifizieren und zu beheben, falls dies notwendig ist.
 
    [Rewrite Code](https://github.com/orgs/ID-Start-Winter22/projects/15)
-   - Code wurde umgeschrieben und liegt bereit
+   - Der Code wurde umgeschrieben und liegt bereit
 
 ## Modifizierung des Front-Ends
 Um das Aussehen unserer Bot-Oberfläche zu verbessern, haben wir den Static Ordner aus dem Repository von Michael Eggers heruntergeladen. Dies war notwendig, um unsere Webseite anzupassen und den Style zu ändern. Anschließend haben wir die HTML- und CSS-Dateien bearbeitet, um eine benutzerdefinierte Website zu erstellen. Um die Webseite den Bedürfnissen der Nutzer anzupassen, haben wir weitere Änderungen und Erweiterungen durchgeführt, um sicherzustellen, dass die Webseite leicht zu navigieren und benutzerfreundlich ist, damit die Nutzer eine positive Erfahrung haben, wenn sie unsere Seite besuchen.
