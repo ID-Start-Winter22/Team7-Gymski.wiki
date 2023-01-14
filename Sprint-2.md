@@ -6,6 +6,8 @@
 ## Pitch Video 
 Um unseren Nutzern das bestmögliche Erlebnis mit Gymski zu bieten, haben wir ein Pitch Video erstellt, das die Interaktion zwischen Nutzern und Herbert demonstriert. In diesem Video werden die verschiedenen Funktionen von Gymski vorgestellt und gezeigt, wie er im Alltag einsetzt werden kann. Das Video veranschaulicht, wie Gymski funktioniert und wie Nutzer von all seinen Funktionen profitieren können. 
 
+   [Produktion eines Pitch Videos](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/4)
+
    - Das geschnittene Pitch Video wurde gedreht und liegt bereit 
 
 # Design Issues
