@@ -9,6 +9,8 @@ Um unseren Nutzern das bestmögliche Erlebnis mit Gymski zu bieten, haben wir ei
    [Produktion eines Pitch Videos](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/4)
 
    - Das geschnittene Pitch Video wurde gedreht und liegt bereit 
+   
+   https://www.youtube.com/watch?v=YPKyY0bM18s&t=1s
 
 # Design Issues
 ## Design Iteration
