@@ -10,7 +10,7 @@ Um unseren Nutzern das bestmögliche Erlebnis mit Gymski zu bieten, haben wir ei
 
    - Das geschnittene Pitch Video wurde gedreht und liegt bereit 
    
-   https://www.youtube.com/watch?v=YPKyY0bM18s&t=1s
+      https://www.youtube.com/watch?v=YPKyY0bM18s&t=1s
 
 # Design Issues
 ## Design Iteration
