@@ -60,6 +60,12 @@ Um den Code für Leser noch besser verständlich zu machen, haben wir ihn übera
    [Rewrite Code](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/40)
    - Der Code wurde umgeschrieben und liegt bereit
 
+## Error Message und Entschuldigung
+Wir haben eine Liste von Antworten vorbereitet, die der Chatbot im Falle von Fehlern verwenden kann, einschließlich einer Entschuldigung an den Nutzer für eventuelle Unvollständigkeiten. Zudem optimierten wir Gymski, dass dieser auf aufkommende Beleidigungen reagieren kann. 
+
+   [Conversation Error / Apology](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/33)
+   - Conversation für Error und Apology wurde erstellt und erweitert 
+
 ## Erweiterung der Rezepte
 Um unseren Nutzern eine große Auswahl und Vielfalt an Rezepten zu bieten, haben wir uns bemüht, neue und interessante Rezepte zu sammeln und in unsere Plattform Gymski zu implementieren. Wir wissen, wie wichtig es ist, dass jeder Nutzer auf seine individuellen Bedürfnisse und Vorlieben eingehen kann, und möchten daher sicherstellen, dass für jeden Geschmack etwas Leckeres dabei ist. Um unseren Nutzern noch mehr Abwechslung und Inspiration zu bieten, haben wir auch die Funktion "Rezeptvorschläge" erweitert. So können unsere Nutzer noch mehr Variationen in ihren Alltag bringen und neue, leckere Gerichte ausprobieren.
 
