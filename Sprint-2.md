@@ -141,3 +141,8 @@ Mit dem "Workout Schedule Issue" möchten wir unseren Nutzern einen individuelle
    [Embed Youtube videos (weekly workout plan)](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/29)
 
    - Der Intent für den Trainingsplan wurde erstellt und liegt bereit
+
+   ![WhatsApp Bild 2023-01-20 um 00 37 05](https://user-images.githubusercontent.com/116879060/213586024-db2b2393-f395-4b17-9566-565adc5e011c.jpg)
+
+
+
