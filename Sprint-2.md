@@ -1,4 +1,4 @@
-![Banner_Sprint_2](https://user-images.githubusercontent.com/116879060/208989512-8dc9552b-e797-4736-b51c-f797507061f9.svg)
+   ![Banner_Sprint_2](https://user-images.githubusercontent.com/116879060/208989512-8dc9552b-e797-4736-b51c-f797507061f9.svg)
 # Dokumentation
    - Die Dokumentation aller Designergebnisse liegt als Pdf bereit
 ## Präsentation
@@ -6,7 +6,7 @@
 ## Pitch Video 
 Um unseren Nutzern das bestmögliche Erlebnis mit Gymski zu bieten, haben wir ein Pitch Video erstellt, das die Interaktion zwischen Nutzern und Herbert demonstriert. In diesem Video werden die verschiedenen Funktionen von Gymski vorgestellt und gezeigt, wie er im Alltag einsetzt werden kann. Das Video veranschaulicht, wie Gymski funktioniert und wie Nutzer von all seinen Funktionen profitieren können. 
 
-[![Untitled_2](https://user-images.githubusercontent.com/96564527/213204566-29b65d74-b649-412f-832b-e6cb0fe98b75.jpg)
+   [![Untitled_2](https://user-images.githubusercontent.com/96564527/213204566-29b65d74-b649-412f-832b-e6cb0fe98b75.jpg)
 ](https://www.youtube.com/watch?v=YPKyY0bM18s&t=1s)
 
    [Produktion eines Pitch Videos](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/4)
@@ -28,14 +28,14 @@ Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben 
 
    - Das Skripts für Usability/Concept Testing wurde erstellt
 
-![Frame 39](https://user-images.githubusercontent.com/116879060/213574450-a8ba3a63-939c-463e-98a1-966bcedfa3dc.png)
+   ![Frame 39](https://user-images.githubusercontent.com/116879060/213574450-a8ba3a63-939c-463e-98a1-966bcedfa3dc.png)
 
 ## Reflektion und Ergebnisse (Chatbot Testing)
 Das Reflektieren des Chatbot-Testings ermöglicht es uns, die Bedürfnisse unserer Nutzer genauer zu verstehen und die Ergebnisse unserer Tests in konkrete Kategorien einzuordnen. Auf diese Weise können wir die Performance und Nutzerfreundlichkeit von Gymski kontinuierlich verbessern und sicherstellen, dass er den Bedürfnissen der User entspricht. Durch das systematische Überprüfen und Analysieren unserer Tests können wir auch feststellen, wo es möglicherweise Schwachstellen gibt und gezielt daran arbeiten, diese zu verbessern. Insgesamt trägt das Reflektieren des Chatbot-Testings dazu bei, unseren Nutzern eine möglichst intuitive und zufriedenstellende Erfahrung zu bieten.
 
    - Die Reflektion ist erstellt worden und liegt bereit
 
-![Frame 41](https://user-images.githubusercontent.com/116879060/213574008-a475a04d-57a4-44e1-9be3-41486bdd03a8.png)
+   ![Frame 41](https://user-images.githubusercontent.com/116879060/213574008-a475a04d-57a4-44e1-9be3-41486bdd03a8.png)
 
 ## Dialog
 Um unseren Nutzern das bestmögliche Erlebnis mit Gymski zu bieten, haben wir den Dialog um zahlreiche Funktionen erweitert und ihn so gestaltet, dass sich Nutzer in einer natürlichen Umgebung mit Herbert unterhalten können. Dafür haben wir in Sprint 1 ein Konzept erstellt, das eine realistische Konversation zwischen Nutzern und Herbert darstellt. Wir haben die Dialoge entsprechend diesem Konzept erweitert, um Nutzern ein möglichst angenehmes und realistisches Erlebnis zu bieten. Die Dialoge zeigen auch, wie die User die verschiedenen Funktionen von Gymski in vollem Umfang nutzen können.
@@ -72,7 +72,7 @@ Wir haben eine Liste von Antworten vorbereitet, die der Chatbot im Falle von Feh
    [Conversation Error / Apology](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/33)
    - Conversation für Error und Apology wurde erstellt und erweitert 
 
-![WhatsApp Bild 2023-01-19 um 13 22 41](https://user-images.githubusercontent.com/116879060/213442785-7e434e63-b0cc-4a4b-b5fa-637881f18b0c.jpg)
+   ![WhatsApp Bild 2023-01-19 um 13 22 41](https://user-images.githubusercontent.com/116879060/213442785-7e434e63-b0cc-4a4b-b5fa-637881f18b0c.jpg)
 
 ## Erweiterung der Rezepte
 Um unseren Nutzern eine große Auswahl und Vielfalt an Rezepten zu bieten, haben wir uns bemüht, neue und interessante Rezepte zu sammeln und in unsere Plattform Gymski zu implementieren. Wir wissen, wie wichtig es ist, dass jeder Nutzer auf seine individuellen Bedürfnisse und Vorlieben eingehen kann, und möchten daher sicherstellen, dass für jeden Geschmack etwas Leckeres dabei ist. Um unseren Nutzern noch mehr Abwechslung und Inspiration zu bieten, haben wir auch die Funktion "Rezeptvorschläge" erweitert. So können unsere Nutzer noch mehr Variationen in ihren Alltag bringen und neue, leckere Gerichte ausprobieren.
@@ -81,13 +81,13 @@ Um unseren Nutzern eine große Auswahl und Vielfalt an Rezepten zu bieten, haben
 
    - Rezepte wurden gesammelt, erweitert und liegen bereit
 
-<img width="608" alt="Screenshot 2023-01-19 131529" src="https://user-images.githubusercontent.com/116879060/213441049-65cf36c1-03ce-42d8-b8a2-cddd9da7fc67.png">
+   <img width="608" alt="Screenshot 2023-01-19 131529" src="https://user-images.githubusercontent.com/116879060/213441049-65cf36c1-03ce-42d8-b8a2-cddd9da7fc67.png">
 
-<img width="613" alt="Screenshot 2023-01-19 131430" src="https://user-images.githubusercontent.com/116879060/213441097-e26fd14a-8f68-4721-a074-d5a846eeb520.png">
+   <img width="613" alt="Screenshot 2023-01-19 131430" src="https://user-images.githubusercontent.com/116879060/213441097-e26fd14a-8f68-4721-a074-d5a846eeb520.png">
 
-<img width="742" alt="Screenshot 2023-01-19 131623" src="https://user-images.githubusercontent.com/116879060/213441149-827a70fb-0cc0-4493-a2ee-6cab68983fb2.png">
+   <img width="742" alt="Screenshot 2023-01-19 131623" src="https://user-images.githubusercontent.com/116879060/213441149-827a70fb-0cc0-4493-a2ee-6cab68983fb2.png">
 
-<img width="559" alt="Screenshot 2023-01-19 131219" src="https://user-images.githubusercontent.com/116879060/213441172-c4ec2dea-d053-4b91-9b9d-2f5f920974e3.png">
+   <img width="559" alt="Screenshot 2023-01-19 131219" src="https://user-images.githubusercontent.com/116879060/213441172-c4ec2dea-d053-4b91-9b9d-2f5f920974e3.png">
 
 ## Kalorienrechner
 Durch das anbieten unseres Kalorienrechners, der den Nutzern ihren täglichen Kalorienbedarf genau berechnet, können wir dem User bei der Erreichung ihrer Fitness- und Gesundheitsziele unterstützen. Der Kalorienrechner nimmt dabei verschiedene Faktoren wie Alter, Geschlecht, Größe, Gewicht und Aktivitätslevel der Nutzer in Betracht und gibt ihnen eine genaue Empfehlung, wie viele Kalorien sie pro Tag zu sich nehmen sollten. Durch den Einsatz dieser Funktion wird Nutzern das lästige Berechnen und Umrechnen von Kalorien erspart und sie haben eine einfache Möglichkeit, ihren Kalorienbedarf zu überwachen und zu steuern.
@@ -97,7 +97,6 @@ Durch das anbieten unseres Kalorienrechners, der den Nutzern ihren täglichen Ka
    - Intent des Kalorienrechners wurde erstellt 
 
    ![WhatsApp Bild 2023-01-19 um 13 22 04](https://user-images.githubusercontent.com/116879060/213442574-839fc432-0238-466f-b7e2-80be91a9daff.jpg)
-
 
 ## Ideen für Übungen sammeln
 Um den Nutzern eine breite Palette von Übungen zur Verfügung zu stellen, die von Krafttraining bis hin zu Cardio und Calisthenics reichen, haben wir eine Sammlung von Übungen zusammengestellt. Auf Wunsch des Nutzers liefert der Bot Übungen, die speziell für das zu trainierende Körperteil geeignet sind, um die Gymski Nutzung zu erleichtern und die Handhabung zu vereinfachen. Dadurch können die Nutzer ihr Training individuell gestalten und sich gezielt auf die Bereiche konzentrieren, an denen sie arbeiten möchten.
