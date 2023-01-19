@@ -28,6 +28,7 @@ Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben 
 
    - Das Skripts für Usability/Concept Testing wurde erstellt
 
+![Frame 39](https://user-images.githubusercontent.com/116879060/213574450-a8ba3a63-939c-463e-98a1-966bcedfa3dc.png)
 
 ## Reflektion und Ergebnisse (Chatbot Testing)
 Das Reflektieren des Chatbot-Testings ermöglicht es uns, die Bedürfnisse unserer Nutzer genauer zu verstehen und die Ergebnisse unserer Tests in konkrete Kategorien einzuordnen. Auf diese Weise können wir die Performance und Nutzerfreundlichkeit von Gymski kontinuierlich verbessern und sicherstellen, dass er den Bedürfnissen der User entspricht. Durch das systematische Überprüfen und Analysieren unserer Tests können wir auch feststellen, wo es möglicherweise Schwachstellen gibt und gezielt daran arbeiten, diese zu verbessern. Insgesamt trägt das Reflektieren des Chatbot-Testings dazu bei, unseren Nutzern eine möglichst intuitive und zufriedenstellende Erfahrung zu bieten.
