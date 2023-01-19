@@ -75,6 +75,10 @@ Um unseren Nutzern eine große Auswahl und Vielfalt an Rezepten zu bieten, haben
 
    - Rezepte wurden gesammelt, erweitert und liegen bereit
 
+![Frame 24](https://user-images.githubusercontent.com/116879060/213412434-33b87936-6c8f-4a83-83d8-aff4d7e48a18.png)
+![Frame 24-1](https://user-images.githubusercontent.com/116879060/213412457-0f49c785-9f1b-438c-bad0-753e8666dfa0.png)
+
+
 ## Kalorienrechner
 Durch das anbieten unseres Kalorienrechners, der den Nutzern ihren täglichen Kalorienbedarf genau berechnet, können wir dem User bei der Erreichung ihrer Fitness- und Gesundheitsziele unterstützen. Der Kalorienrechner nimmt dabei verschiedene Faktoren wie Alter, Geschlecht, Größe, Gewicht und Aktivitätslevel der Nutzer in Betracht und gibt ihnen eine genaue Empfehlung, wie viele Kalorien sie pro Tag zu sich nehmen sollten. Durch den Einsatz dieser Funktion wird Nutzern das lästige Berechnen und Umrechnen von Kalorien erspart und sie haben eine einfache Möglichkeit, ihren Kalorienbedarf zu überwachen und zu steuern.
 
