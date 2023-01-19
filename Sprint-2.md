@@ -26,14 +26,15 @@ Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben 
 
    [Usability Testing](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/42)
 
-   - Erstellung des Skripts für Usability/Concept Testing auf Miro
+   - Das Skripts für Usability/Concept Testing wurde erstellt
 
-      https://miro.com/app/board/uXjVP-pEp8g=/
 
 ## Reflektion und Ergebnisse (Chatbot Testing)
 Das Reflektieren des Chatbot-Testings ermöglicht es uns, die Bedürfnisse unserer Nutzer genauer zu verstehen und die Ergebnisse unserer Tests in konkrete Kategorien einzuordnen. Auf diese Weise können wir die Performance und Nutzerfreundlichkeit von Gymski kontinuierlich verbessern und sicherstellen, dass er den Bedürfnissen der User entspricht. Durch das systematische Überprüfen und Analysieren unserer Tests können wir auch feststellen, wo es möglicherweise Schwachstellen gibt und gezielt daran arbeiten, diese zu verbessern. Insgesamt trägt das Reflektieren des Chatbot-Testings dazu bei, unseren Nutzern eine möglichst intuitive und zufriedenstellende Erfahrung zu bieten.
 
    - Die Reflektion ist erstellt worden und liegt bereit
+
+![Frame 41](https://user-images.githubusercontent.com/116879060/213574008-a475a04d-57a4-44e1-9be3-41486bdd03a8.png)
 
 ## Dialog
 Um unseren Nutzern das bestmögliche Erlebnis mit Gymski zu bieten, haben wir den Dialog um zahlreiche Funktionen erweitert und ihn so gestaltet, dass sich Nutzer in einer natürlichen Umgebung mit Herbert unterhalten können. Dafür haben wir in Sprint 1 ein Konzept erstellt, das eine realistische Konversation zwischen Nutzern und Herbert darstellt. Wir haben die Dialoge entsprechend diesem Konzept erweitert, um Nutzern ein möglichst angenehmes und realistisches Erlebnis zu bieten. Die Dialoge zeigen auch, wie die User die verschiedenen Funktionen von Gymski in vollem Umfang nutzen können.
