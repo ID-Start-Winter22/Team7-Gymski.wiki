@@ -2,7 +2,7 @@
 # Dokumentation
    - Die Dokumentation aller Designergebnisse liegt als Pdf bereit
 
-   [Design_Ergebnisse.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10461672/Design_Ergebnisse.pdf)
+       [Design_Ergebnisse.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10461672/Design_Ergebnisse.pdf)
 
 ## Präsentation
    - Die Präsentation wurde erstellt und umfasst die Dokumente aller Arbeiten inklusive den Erweiterungen für Sprint 2 
