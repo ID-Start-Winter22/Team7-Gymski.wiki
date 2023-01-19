@@ -7,6 +7,9 @@
        [Design_Ergebnisse.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10461672/Design_Ergebnisse.pdf)
 
 ## Präsentation
+
+   [Präsentation der Sprints](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
+
    - Die Präsentation wurde erstellt und umfasst die Dokumente aller Arbeiten inklusive den Erweiterungen für Sprint 2 
 
      **Vollständige Präsentation  (Stand Sprint 2)**
