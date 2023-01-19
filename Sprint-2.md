@@ -76,6 +76,7 @@ Um unseren Nutzern eine große Auswahl und Vielfalt an Rezepten zu bieten, haben
    [Rezeptideen sammeln und erweitern](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/10)
 
    - Rezepte wurden gesammelt, erweitert und liegen bereit
+
 <img width="608" alt="Screenshot 2023-01-19 131529" src="https://user-images.githubusercontent.com/116879060/213441049-65cf36c1-03ce-42d8-b8a2-cddd9da7fc67.png">
 
 <img width="613" alt="Screenshot 2023-01-19 131430" src="https://user-images.githubusercontent.com/116879060/213441097-e26fd14a-8f68-4721-a074-d5a846eeb520.png">
@@ -84,14 +85,15 @@ Um unseren Nutzern eine große Auswahl und Vielfalt an Rezepten zu bieten, haben
 
 <img width="559" alt="Screenshot 2023-01-19 131219" src="https://user-images.githubusercontent.com/116879060/213441172-c4ec2dea-d053-4b91-9b9d-2f5f920974e3.png">
 
-
-
 ## Kalorienrechner
 Durch das anbieten unseres Kalorienrechners, der den Nutzern ihren täglichen Kalorienbedarf genau berechnet, können wir dem User bei der Erreichung ihrer Fitness- und Gesundheitsziele unterstützen. Der Kalorienrechner nimmt dabei verschiedene Faktoren wie Alter, Geschlecht, Größe, Gewicht und Aktivitätslevel der Nutzer in Betracht und gibt ihnen eine genaue Empfehlung, wie viele Kalorien sie pro Tag zu sich nehmen sollten. Durch den Einsatz dieser Funktion wird Nutzern das lästige Berechnen und Umrechnen von Kalorien erspart und sie haben eine einfache Möglichkeit, ihren Kalorienbedarf zu überwachen und zu steuern.
 
    [Kalorienbedarf Rechner](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/25)
 
    - Intent des Kalorienrechners wurde erstellt 
+
+   ![WhatsApp Bild 2023-01-19 um 13 22 04](https://user-images.githubusercontent.com/116879060/213442574-839fc432-0238-466f-b7e2-80be91a9daff.jpg)
+
 
 ## Ideen für Übungen sammeln
 Um den Nutzern eine breite Palette von Übungen zur Verfügung zu stellen, die von Krafttraining bis hin zu Cardio und Calisthenics reichen, haben wir eine Sammlung von Übungen zusammengestellt. Auf Wunsch des Nutzers liefert der Bot Übungen, die speziell für das zu trainierende Körperteil geeignet sind, um die Gymski Nutzung zu erleichtern und die Handhabung zu vereinfachen. Dadurch können die Nutzer ihr Training individuell gestalten und sich gezielt auf die Bereiche konzentrieren, an denen sie arbeiten möchten.
