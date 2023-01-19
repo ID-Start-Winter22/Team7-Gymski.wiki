@@ -55,6 +55,8 @@ Um das Aussehen unserer Bot-Oberfläche zu verbessern, haben wir den Static Ordn
    [Finish Front End](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/39)
 
    - Das Frontend wurde modifiziert und ist bereit
+
+![Frame 32](https://user-images.githubusercontent.com/116879060/213400137-3ec3b473-3285-44ba-9337-f9ff2e58a219.png)
 ## Backend
 
 ## Code umschreiben
