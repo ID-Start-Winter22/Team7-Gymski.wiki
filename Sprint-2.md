@@ -62,6 +62,8 @@ Um den Code für Leser noch besser verständlich zu machen, haben wir ihn übera
    [Rewrite Code](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/40)
    - Der Code wurde umgeschrieben und liegt bereit
 
+   ![WhatsApp Bild 2023-01-19 um 12 53 22](https://user-images.githubusercontent.com/116879060/213439543-a83d1e41-7e18-4995-b2a3-2b0fc4a0b339.jpg)
+
 ## Error Message und Entschuldigung
 Wir haben eine Liste von Antworten vorbereitet, die der Chatbot im Falle von Fehlern verwenden kann, einschließlich einer Entschuldigung an den Nutzer für eventuelle Unvollständigkeiten. Zudem optimierten wir Gymski, dass dieser auf aufkommende Beleidigungen reagieren kann. 
 
@@ -92,6 +94,8 @@ Um den Nutzern eine breite Palette von Übungen zur Verfügung zu stellen, die v
    [Ideen für Übungen sammeln](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/11)
 
    - Übungen wurden gesammelt und liegen bereit 
+
+   ![WhatsApp Bild 2023-01-19 um 12 52 55](https://user-images.githubusercontent.com/116879060/213439126-02b67af4-0123-46c0-aa58-300c46d45f12.jpg)
 
 ## Hiit Challenges
 Um unseren Nutzern ein abwechslungsreiches und herausforderndes Training zu bieten, haben wir Hiit-Challenges entwickelt. Diese bestehen aus speziell ausgewählten Übungen, die ihren Fokus darauf legen, die körperliche Leistungsfähigkeit der User zu verbessern und ihnen die Möglichkeit geben, sich selbst herauszufordern und ihre persönlichen Fitnessziele zu erreichen. Durch individuelle Herausforderungen werden die Gymski Nutzer motiviert, ihr Bestes zu geben und ihre körperliche Fitness stetig zu verbessern.
