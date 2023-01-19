@@ -132,3 +132,12 @@ Um unseren Nutzern ein abwechslungsreiches und herausforderndes Training zu biet
    [Hiit Challenges](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/12)
 
    - Intent der Hiit Challenges wurde erstellt und ist bereit
+
+## Workout Schedule
+Mit dem "Workout Schedule Issue" möchten wir unseren Nutzern einen individuellen Trainingsplan anbieten, der direkt im Chat abgerufen werden kann. Dazu haben wir eingebettete Videos bereitgestellt, damit Nutzer dem Workout direkt im Chat folgen können, ohne auf eine externe Seite wechseln zu müssen. Der Trainingsplan wurde für beide Geschlechter angepasst und enthält separate Workout Schedules für Männer und Frauen. 
+
+   [Workout Schedule ](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/2)
+
+   [Embed Youtube videos (weekly workout plan)](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/29)
+
+   - Der Intent für den Trainingsplan wurde erstellt und liegt bereit
