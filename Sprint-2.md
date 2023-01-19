@@ -13,8 +13,6 @@ Um unseren Nutzern das bestmögliche Erlebnis mit Gymski zu bieten, haben wir ei
 
    - Das geschnittene Pitch Video wurde gedreht und liegt bereit 
    
-      
-
 # Design Issues
 ## Design Iteration
 In Sprint 1 haben wir das Design von den Items (Look&Feel): Icons, dem Bot Namen, dem Charakter und der Tone-of-voice iteriert und weiterentwickelt. Aufgrund der Bewertung aus diesem Sprint sehen wir keine Notwendigkeit, weitere Änderungen am Design vorzunehmen. Wir sind der Meinung, dass das aktuelle Design gut funktioniert und es keine Anpassungen benötigt. 
@@ -56,8 +54,7 @@ Um das Aussehen unserer Bot-Oberfläche zu verbessern, haben wir den Static Ordn
 
    - Das Frontend wurde modifiziert und ist bereit
 
-![Frame 32](https://user-images.githubusercontent.com/116879060/213400137-3ec3b473-3285-44ba-9337-f9ff2e58a219.png)
-## Backend
+   ![Frame 32](https://user-images.githubusercontent.com/116879060/213400137-3ec3b473-3285-44ba-9337-f9ff2e58a219.png)
 
 ## Code umschreiben
 Um den Code für Leser noch besser verständlich zu machen, haben wir ihn überarbeitet und umgeschrieben. Wir haben darauf geachtet, dass der Code gut strukturiert ist und dass Variablen und Funktionen sinnvolle Namen haben. Dadurch wird es für Leser einfacher, den Code zu verstehen und nachzuvollziehen, wie er funktioniert. Es ist auch wichtig, den Code regelmäßig zu überprüfen und zu optimieren, um sicherzustellen, dass er fehlerfrei und effizient ausgeführt wird. Durch einen gut strukturierten und leicht verständlichen Code wird es zudem einfacher, Fehler zu identifizieren und zu beheben, falls dies notwendig ist.
