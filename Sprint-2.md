@@ -146,5 +146,8 @@ Mit dem "Workout Schedule Issue" möchten wir unseren Nutzern einen individuelle
 
    ![WhatsApp Bild 2023-01-20 um 00 37 05](https://user-images.githubusercontent.com/116879060/213586024-db2b2393-f395-4b17-9566-565adc5e011c.jpg)
 
+   ![WhatsApp Bild 2023-01-20 um 00 44 40](https://user-images.githubusercontent.com/116879060/213587952-bcc2a9db-795f-4d92-aec3-424f17360705.jpg)
+
+
 
 
