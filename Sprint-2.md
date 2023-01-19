@@ -8,6 +8,15 @@
 
 ## Präsentation
    - Die Präsentation wurde erstellt und umfasst die Dokumente aller Arbeiten inklusive den Erweiterungen für Sprint 2 
+
+     **Vollständige Präsentation  (Stand Sprint 2)**
+
+      [Gymski.Prasi.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10461783/Gymski.Prasi.pdf)
+
+     **Erweiterung der Präsentation Sprint 2** 
+
+      [Gymski.Bot.Sprint.2.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10461774/Gymski.Bot.Sprint.2.pdf)
+
 ## Pitch Video 
 Um unseren Nutzern das bestmögliche Erlebnis mit Gymski zu bieten, haben wir ein Pitch Video erstellt, das die Interaktion zwischen Nutzern und Herbert demonstriert. In diesem Video werden die verschiedenen Funktionen von Gymski vorgestellt und gezeigt, wie er im Alltag einsetzt werden kann. Das Video veranschaulicht, wie Gymski funktioniert und wie Nutzer von all seinen Funktionen profitieren können. 
   
