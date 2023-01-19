@@ -10,14 +10,14 @@
    - Die Präsentation wurde erstellt und umfasst die Dokumente aller Arbeiten inklusive den Erweiterungen für Sprint 2 
 ## Pitch Video 
 Um unseren Nutzern das bestmögliche Erlebnis mit Gymski zu bieten, haben wir ein Pitch Video erstellt, das die Interaktion zwischen Nutzern und Herbert demonstriert. In diesem Video werden die verschiedenen Funktionen von Gymski vorgestellt und gezeigt, wie er im Alltag einsetzt werden kann. Das Video veranschaulicht, wie Gymski funktioniert und wie Nutzer von all seinen Funktionen profitieren können. 
-
-   [![Untitled_2](https://user-images.githubusercontent.com/96564527/213204566-29b65d74-b649-412f-832b-e6cb0fe98b75.jpg)
-](https://www.youtube.com/watch?v=YPKyY0bM18s&t=1s)
-
-   [Produktion eines Pitch Videos](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/4)
+  
+ [Produktion eines Pitch Videos](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/4)
 
    - Das geschnittene Pitch Video wurde gedreht und liegt bereit 
    
+   [![Untitled_2](https://user-images.githubusercontent.com/96564527/213204566-29b65d74-b649-412f-832b-e6cb0fe98b75.jpg)
+](https://www.youtube.com/watch?v=YPKyY0bM18s&t=1s)
+
 # Design Issues
 ## Design Iteration
 In Sprint 1 haben wir das Design von den Items (Look&Feel): Icons, dem Bot Namen, dem Charakter und der Tone-of-voice iteriert und weiterentwickelt. Aufgrund der Bewertung aus diesem Sprint sehen wir keine Notwendigkeit, weitere Änderungen am Design vorzunehmen. Wir sind der Meinung, dass das aktuelle Design gut funktioniert und es keine Anpassungen benötigt. 
