@@ -37,7 +37,11 @@ In Sprint 1 haben wir das Design von den Items (Look&Feel): Icons, dem Bot Namen
    [Ideation and Sprint 1](https://github.com/ID-Start-Winter22/Team7-Gymski/wiki/Ideation-and-Sprint-1)
 
    - Design Iteration wurde in Sprint 1 weiterentwickelt und liegt unter "Ideation and Sprint 1" bereit
- 
+
+   ![Frame 44](https://user-images.githubusercontent.com/116879060/213592547-1f4c257f-7bcc-4e69-8cc4-77378a466832.png)
+
+   ![Frame 45](https://user-images.githubusercontent.com/116879060/213592556-74b05bb6-1669-4c4a-9c47-061c4db54fd0.png)
+
 ## Usability Testing 
 Um unseren Chatbot optimal an die Bedürfnisse unserer Nutzer anzupassen, haben wir ein ausführliches Konzept für Usability-Tests erstellt. Wir haben ein Prototypen entwickelt und diesen von Nutzern testen lassen, um deren Reaktionen und Rückmeldungen zu beobachten und zu analysieren. Während der Testphase haben wir aufmerksam die Interaktionen und Verhaltensweisen der Probanden beobachtet und diese Daten genutzt, um Gymski zu verbessern und weiterzuentwickeln. Durch diesen iterativen Prozess haben wir sichergestellt, dass Gymski den Anforderungen und Wünschen der Nutzer entspricht und eine hohe Usability aufweist    
 
