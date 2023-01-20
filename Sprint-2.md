@@ -142,7 +142,7 @@ Mit dem "Workout Schedule Issue" möchten wir unseren Nutzern einen individuelle
 
    - Der Intent für den Trainingsplan wurde erstellt und liegt bereit
 
-   ![WhatsApp Bild 2023-01-20 um 00 41 44](https://user-images.githubusercontent.com/116879060/213586711-a602ff9e-67f5-43d1-81f4-9ca20b4c4f29.jpg)
+   ![Frame 44](https://user-images.githubusercontent.com/116879060/213588696-b06a6376-5523-49ba-b7aa-332aa6c4defc.png)
 
    ![WhatsApp Bild 2023-01-20 um 00 37 05](https://user-images.githubusercontent.com/116879060/213586024-db2b2393-f395-4b17-9566-565adc5e011c.jpg)
 
