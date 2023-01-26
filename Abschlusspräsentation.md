@@ -1,3 +1,7 @@
+# Abschlusspräsentation
+[Abschlusspräsentation.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10508934/Abschlussprasentation.pdf)
+
+
 
 ![image](https://user-images.githubusercontent.com/116879060/214827930-9b4a42c2-b4bf-4ea9-9e53-ddee8e636007.png)
 ![image](https://user-images.githubusercontent.com/116879060/214828794-f678bcdc-86b0-404d-8f2c-e4dd7665dc5b.png)
