@@ -1,7 +1,7 @@
 # Abschlusspräsentation
 [Präsentation der Sprints](https://github.com/ID-Start-Winter22/Team7-Gymski/issues/34)
 
-- Die Abschlusspräsentation wurde erstellt und liegt bereit
+- Die Abschlusspräsentation wurde erstellt und liegt als Pdf bereit
 
    [Abschlusspräsentation.pdf](https://github.com/ID-Start-Winter22/Team7-Gymski/files/10508934/Abschlussprasentation.pdf)
 
